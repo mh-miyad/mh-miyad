@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./github-img.png" alt="Mahamudul Hasan Miyad - Full Stack Developer" width="100%" style="border-radius: 12px;" />
+  <img src="./github-img.png" alt="Mahamudul Hasan Miyad - Full-Stack and AI Engineer" width="100%" style="border-radius: 12px;" />
 </div>
 
 <h1 align="center">Hi 👋, I'm Mahamudul Hasan Miyad</h1>
-<h3 align="center"> Full Stack Developer | Founder and MD @Xiomtech | Product Builder</h3>
+<h3 align="center">Full-Stack and AI Engineer | Founder and Lead Engineer @XiomTech | Product Builder</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+Products+is+My+Passion;5%2B+Years+of+Experience;MERN+Stack+Specialist;Working+with+International+Clients" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+Products+is+My+Passion;Full-Stack+and+AI+Engineer;Next.js+%7C+NestJS+%7C+LangGraph;Working+with+International+Clients" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -30,185 +30,156 @@
 
 > **"Building Products is My Passion"**
 
-I'm a **Full Stack Developer** with **5+ years** of hands-on experience building high-performance web applications and digital products. I specialize in the **MERN stack** and have a deep passion for **product development** — turning complex ideas into elegant, scalable solutions that drive real business results.
+I'm a **Full-Stack and AI Engineer** with about **5 years** of professional experience (since January 2022) and **50+ production projects** for international clients, most of them under NDA. I work mainly in **TypeScript** with **Next.js, NestJS and PostgreSQL**, and I build LLM-powered features with **LangChain, LangGraph, RAG and MCP**.
 
-Currently crafting **enterprise-grade solutions** at **Royex Technologies**, collaborating with **international clients** across UAE, Saudi Arabia, Qatar, and beyond. I thrive in fast-paced environments where innovation meets execution.
+As founder of **XiomTech**, my independent software studio, I take business problems from the first discovery call through architecture, deployment and support, for clients in Bangladesh, the UAE and Qatar.
 
-- 🔭 **Currently building:** Enterprise solutions at **XiomTech ** for global clients
-- 🌱 **Mastering:** Advanced TypeScript, System Design, Microservices Architecture
-- 💡 **Passion:** Building products that solve real problems and delight users
-- 👯 **Open to collaborate on:** Innovative SaaS products, E-commerce platforms, AI-powered solutions
-- 💬 **Ask me about:** React.js, Node.js, Next.js, MongoDB, System Architecture
-- ⚡ **Fun fact:** I believe great code is like poetry — elegant, expressive, and timeless ☕
+- 🔭 **Currently building:** M0 (AI accounting software) and client systems at **XiomTech**
+- 🌱 **Learning:** System Design, Distributed Systems, AI Evaluation
+- 💡 **Passion:** Building products that solve real problems for real businesses
+- 👯 **Open to:** Forward Deployed / Full-Stack / AI Engineering roles and collaborations
+- 💬 **Ask me about:** Next.js, NestJS, PostgreSQL, LangGraph, multi-tenant SaaS, Docker and VPS deployment
 
 ---
 
 ## 💼 Professional Experience
 
-### 🏢 **Full Stack Developer** @ [Royex Technologies](https://royex.ae/)
-*December 2023 - 2025 | Dubai, UAE (Remote)*
+### 🏢 **Founder and Lead Engineer** @ XiomTech (independent software studio)
+*November 2025 - Present | Dhaka, Bangladesh*
 
-Royex Technologies is a leading AI-Transformation and Digital Solutions agency based in Dubai, delivering premium web design, mobile apps, eCommerce solutions, and AI-powered business systems to 500+ clients across the Middle East.
+- 🔹 Work directly with business owners: technical discovery, product demos, scoping, delivery and support
+- 🔹 Took five products from zero to one: **M0**, **XiomCare**, **Tutor AI**, a **school ERP** and **XiomOS AllPOS**
+- 🔹 Built **XiomPOS**, a multi-tenant POS and e-commerce platform with paying customers in Bangladesh, Dubai and Qatar
+- 🔹 Run production infrastructure on Linux VPS servers with Docker, Coolify and Dokploy
 
-- 🔹 **Engineered** scalable web applications serving **10,000+ daily active users**
-- 🔹 **Developed** 15+ responsive, high-performance web interfaces improving engagement by 25%
-- 🔹 **Built** 10+ reusable React component libraries, reducing development time by 30%
-- 🔹 **Collaborated** with international teams across Dubai, Qatar, India, and Bangladesh
-- 🔹 **Delivered** projects for enterprise clients in retail, real estate, hospitality, and government sectors
+### 🏢 **Frontend Developer** @ [Royex Technologies](https://royex.ae/)
+*August 2023 - July 2025 | Dubai, UAE (Remote)*
 
-### 🏢 **MERN Stack Developer** @ Lumen Soft Tech
-*July 2022 - November 2023*
+- 🔹 **Eyaana AI:** frontend for a conversational AI sales agent on WhatsApp and web chat (real-time chat console, AI-to-human handover, analytics, multilingual support)
+- 🔹 **Fleeto:** frontend features for a real-time GPS tracking and fleet management platform
+- 🔹 **EvensPro:** event management screens for ticketing, RSVP and attendee management
+- 🔹 Delivered 45+ responsive pages and 60+ reusable React and TypeScript components with teams in Dubai
 
-- 🔹 **Architected** full-stack applications using React, Next.js, Node.js, and MongoDB
-- 🔹 **Optimized** application performance, achieving **30% faster load times**
-- 🔹 **Designed** RESTful APIs handling **50,000+ daily requests** with 99.9% uptime
-- 🔹 **Mentored** junior developers and established code review best practices
+### 🏢 **Full Stack Developer** @ Lumen Soft Tech Limited
+*January 2022 - November 2023 | Dhaka, Bangladesh*
 
----
-
-## 🚀 Featured Projects & Products I've Built
-
-### 🤖 **Eyaana AI** | AI-First Customer Support Platform
-[![Live](https://img.shields.io/badge/🌐_Live-eyaana.com-6366F1?style=flat-square)](https://eyaana.com)
-
-An advanced AI-first customer support and sales platform tailored for large enterprises. Combines AI chat automation with human agent handover for seamless customer interactions.
-
-- ✅ **Developed** AI-powered chat interfaces handling **10,000+ concurrent conversations**
-- ✅ **Built** multi-channel support integrating WhatsApp, Instagram, Messenger, and web chat
-- ✅ **Implemented** real-time language translation supporting **50+ languages**
-- ✅ **Created** analytics dashboard for tracking AI performance and customer satisfaction
-
-**🛠️ Tech Stack:** `React` `TypeScript` `Node.js` `Python` `OpenAI API` `MongoDB` `WebSocket`
-
-**📊 Impact:** Trusted by **50+ enterprise clients** across real estate, healthcare, e-commerce, and tourism sectors
+- 🔹 Built and maintained full-stack MERN applications (React, Node.js, Express, MongoDB)
+- 🔹 Optimised MongoDB queries and API response times; deployed projects on Vercel, Render and AWS
+- 🔹 Named **Best Employee of the Year (2022)**
 
 ---
 
-### 🎫 **EvensPro** | Event Management System
-[![Live](https://img.shields.io/badge/🌐_Live-evenspro.com-EC4899?style=flat-square)](https://evenspro.com)
+## 🚀 Featured Projects
 
-A comprehensive event management and ticketing platform serving Dubai, Saudi Arabia, Qatar, and the Middle East. Used for managing exhibitions, conferences, galas, and cultural festivals.
+### 🧾 **M0** | Global AI Accounting Software (flagship)
+[![Live](https://img.shields.io/badge/🌐_Live-mzero.xiomtech.net-6366F1?style=flat-square)](https://mzero.xiomtech.net)
+[![Google Play](https://img.shields.io/badge/▶_Google_Play-M0-34A853?style=flat-square)](https://play.google.com/store/apps/details?id=com.mzero.m0)
 
-- ✅ **Engineered** end-to-end event management features including ticketing, RSVP tracking, and attendee management
-- ✅ **Built** customizable event websites and branded mobile applications
-- ✅ **Implemented** QR code-based check-in systems processing **5,000+ attendees per event**
-- ✅ **Developed** real-time analytics and reporting dashboards for event organizers
+Cloud accounting, invoicing and POS for small and cross-border businesses, on web and Android.
 
-**🛠️ Tech Stack:** `Next.js` `Node.js` `PostgreSQL` `AWS` `Stripe` `GSAP`
+- ✅ Double-entry ledger, P&L, balance sheet, cash flow, tax summaries, inventory and credit sales
+- ✅ AI assistant that answers questions about a business's own transactions, plus an AI weekly digest
+- ✅ Invoice and receipt reading with OCR and a resumable LangGraph workflow
+- ✅ Multi-tenant: per-business data isolation, 5 roles, multi-currency, bKash, Nagad and PayNow
 
-**📊 Impact:** Successfully managed **100+ major events** across UAE, USA, and Middle East
+**🛠️ Tech Stack:** `Next.js` `LangChain` `LangGraph` `OCR` `Android`
 
 ---
 
 ### 🏥 **XiomCare** | Hospital Management System
-[![Company](https://img.shields.io/badge/🏢_XiomTech-xiomtech.net-06B6D4?style=flat-square)](https://xiomtech.net)
+[![Live](https://img.shields.io/badge/🌐_Live-xiomcare.xiomtech.net-06B6D4?style=flat-square)](https://xiomcare.xiomtech.net)
 
-A comprehensive Hospital & Clinic Management System (HMS) digitizing OPD/IPD operations, electronic medical records, and pharmacy inventory management.
+Multi-branch hospital and clinic management system with 16 module groups.
 
-- ✅ **Developed** patient management modules with electronic health records
-- ✅ **Built** appointment scheduling system handling **1,000+ daily bookings**
-- ✅ **Implemented** pathology lab integration and report management
-- ✅ **Created** billing and insurance claim processing workflows
+- ✅ OPD and queue management, IPD and beds, EMR and digital prescriptions
+- ✅ Laboratory (LIS) with HL7 import, radiology, pharmacy with FEFO dispensing, blood bank
+- ✅ Billing, insurance (TPA), double-entry accounting, HRM and telemedicine
+- ✅ Role-based access control with 10 roles; cloud or on-premise deployment
 
-**🛠️ Tech Stack:** `React` `Node.js` `MongoDB` `Express.js` `Docker`
-
----
-
-### 💼 **XiomPOS** | Point of Sale System
-[![Company](https://img.shields.io/badge/🏢_XiomTech-xiomtech.net-6366F1?style=flat-square)](https://xiomtech.net)
-
-The fastest POS system built for Bangladeshi retail and restaurants — cloud-based, offline-ready, and **NBR VAT-compliant**.
-
-- ✅ **Built** real-time inventory management with multi-branch synchronization
-- ✅ **Implemented** NBR VAT-compliant invoicing with automatic Mushak 6.10 generation
-- ✅ **Integrated** bKash, Nagad, Rocket, and card payment gateways
-- ✅ **Developed** Kitchen Order Tickets (KOT) and table management for restaurants
-
-**🛠️ Tech Stack:** `React` `Node.js` `PostgreSQL` `Redis` `Electron`
-
-**📊 Impact:** Deployed across **200+ retail outlets and restaurants** in Bangladesh
+**🛠️ Tech Stack:** `Next.js` `NestJS` `PostgreSQL`
 
 ---
 
-### 🎮 **Pokobai** | Tech E-Commerce & Gadget Store
-[![Live](https://img.shields.io/badge/🌐_Live-pokobai.com-EC4899?style=flat-square)](https://pokobai.com)
+### 🎓 **Tutor AI** | AI Study Assistant
 
-Bangladesh's **#1 tech e-commerce store** for gaming accessories, smartphones, gadgets, and creative equipment — both online and in-store.
+AI helper for students from Class 5 to university: study notes, step-by-step math solving and subject Q&A.
 
-- ✅ **Engineered** high-performance e-commerce platform serving **50,000+ monthly users**
-- ✅ **Built** advanced product catalog with **5,000+ SKUs** across multiple categories
-- ✅ **Implemented** nationwide delivery system covering all **64 districts**
-- ✅ **Developed** service center management and warranty tracking modules
+- ✅ LangGraph agent workflow with tool calling and structured outputs
+- ✅ RAG over the student's own notes with embeddings and a vector database
+- ✅ Grade-aware explanations and real-time streaming responses
 
-**🛠️ Tech Stack:** `React` `Node.js` `MongoDB` `Express.js` `AWS S3`
-
-**📊 Impact:** #1 rated tech e-commerce store in Bangladesh with **15+ service centers**
+**🛠️ Tech Stack:** `Next.js` `NestJS` `LangChain` `LangGraph`
 
 ---
 
-### 📱 **Kry International** | E-Commerce Platform
-[![Live](https://img.shields.io/badge/🌐_Live-kryinternational.com-06B6D4?style=flat-square)](https://kryinternational.com)
+### 🏫 **School ERP** | Client Deployment
+[![Live](https://img.shields.io/badge/🌐_Live-edu.xiomtech.net-EC4899?style=flat-square)](https://edu.xiomtech.net)
 
-Bangladesh's leading online smartphone and gadget shop offering authentic products from Apple, Samsung, Xiaomi, OnePlus, and more.
+School portal for Global International School & College, Dhaka: online admissions with bKash and Nagad payment, proctored online exams, results and QR-verified marksheets.
 
-- ✅ **Developed** full-scale e-commerce platform with **10,000+ products**
-- ✅ **Built** advanced product filtering and search functionality
-- ✅ **Implemented** flash sales and promotional campaign modules
-- ✅ **Created** customer review and rating system
-
-**🛠️ Tech Stack:** `Next.js` `Node.js` `MongoDB` `Tailwind CSS` `Stripe`
+**🛠️ Tech Stack:** `Next.js`
 
 ---
 
-### 🛒 **Flipomart** | E-Commerce Platform
-A comprehensive e-commerce solution designed for the Bangladesh market, enabling seamless online shopping experiences.
+### 💼 **XiomOS AllPOS** | Offline-First Desktop POS
+[![Releases](https://img.shields.io/badge/⬇_Releases-v1.0.1-6366F1?style=flat-square)](https://github.com/mh-miyad/AllPOS-releases/releases)
 
-- ✅ **Built** a full-featured e-commerce platform with product catalog, cart, and checkout
-- ✅ **Integrated** multiple payment gateways including bKash, Nagad, and card payments
-- ✅ **Implemented** real-time inventory management and order tracking
-- ✅ **Optimized** for mobile-first experience with 40% faster load times
+Offline-first point of sale for auto parts and electronics shops. Keeps selling without internet, syncs to the cloud when back online, and auto-updates in the background.
 
-**🛠️ Tech Stack:** `Next.js` `Node.js` `MongoDB` `Redis` `Stripe` `Tailwind CSS`
+---
+
+### 🛒 **Other client work**
+E-commerce and business sites for clients including [Pokobai](https://pokobai.com), Kry International and Flipomart, plus Eyaana AI, Fleeto and EvensPro at Royex Technologies.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### **Frontend Development**
+### **Languages**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+</p>
+
+### **AI and LLM**
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" alt="MCP" />
+  <img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge" alt="RAG" />
+</p>
+
+### **Frontend**
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI" />
 </p>
 
-### **Backend Development**
+### **Backend and Databases**
 <p>
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
   <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-### **Cloud & DevOps**
+### **Cloud and DevOps**
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-### **Tools & Design**
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white" alt="Jest" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 </p>
 
 ---
@@ -226,14 +197,6 @@ A comprehensive e-commerce solution designed for the Bangladesh market, enabling
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mh-miyad&theme=onedark&column=7" alt="GitHub Trophies" />
-</p>
-
----
-
 ## 📈 Contribution Graph
 
 <p align="center">
@@ -244,17 +207,22 @@ A comprehensive e-commerce solution designed for the Bangladesh market, enabling
 
 ## 🎓 Education
 
-**Bachelor of Business Administration (BBA) in Accounting**  
-*Green University of Bangladesh* | 2024 - 2028
+**B.S. in Computer Science** (online, in progress)  
+*University of the People* | 2025 - 2028 (expected)
+
+**BBA in Accounting** (discontinued to work full-time as a software engineer)  
+*Green University of Bangladesh* | 2023
+
+**Higher Secondary Certificate (HSC)** | GPA 5.00 (A+)
 
 ---
 
-## 🏆 Awards & Recognition
+## 🏆 Awards and Recognition
 
 | Award | Year |
 |-------|------|
+| 🏆 **Best Employee of the Year**, Lumen Soft Tech | 2022 |
 | 🥇 **Creative Front End Developer of the Month** | 2023 |
-| 🏆 **Best Employee of the Year** - Lumen Soft Tech | 2022 |
 
 ---
 
@@ -282,7 +250,7 @@ A comprehensive e-commerce solution designed for the Bangladesh market, enabling
 
 ## 💭 Developer Philosophy
 
-> "Building great products isn't just about writing code — it's about understanding people, solving problems, and creating experiences that matter. Every line of code I write is a step toward making someone's life easier."
+> "Building great products isn't just about writing code. It's about understanding people, solving problems and creating experiences that matter."
 
 ---
 
@@ -290,8 +258,8 @@ A comprehensive e-commerce solution designed for the Bangladesh market, enabling
   <img src="https://komarev.com/ghpvc/?username=mh-miyad&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-<h3 align="center">Let's Build Something Amazing Together! 🚀</h3>
+<h3 align="center">Let's Build Something Useful Together! 🚀</h3>
 
 <p align="center">
-  <i>Open for freelance projects, collaborations, and full-time opportunities</i>
+  <i>Open to full-time engineering roles, freelance projects and collaborations</i>
 </p>
