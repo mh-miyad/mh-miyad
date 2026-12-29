@@ -6,6 +6,8 @@ on:
       - ".github/workflows/profile.yml"
       - "scripts/refresh.py"
       - "scripts/weave.py"
+      - "scripts/cards.py"
+      - "scripts/card-icons.json"
       - "README.md"
   workflow_dispatch:
   schedule:
@@ -32,6 +34,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md assets/week.svg assets/activity.svg assets/daily.svg assets/languages.svg assets/rug.svg assets/activity-mobile.svg assets/languages-mobile.svg
+          git add assets/highlights.svg assets/highlights-mobile.svg assets/periods.svg assets/periods-mobile.svg
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh contribution statistics, motifs and visitor rug'
             git push

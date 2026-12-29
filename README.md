@@ -10,7 +10,7 @@ I'm **Mahamudul Hasan Miyad**, a full-stack and AI engineer based in Dhaka, Bang
 
 <img src="assets/icons/status.svg" width="16" alt=""> Open to full-stack, AI and forward deployed engineering roles.
 
-<a href="https://portfolio-miyad.vercel.app/"><img src="assets/portfolio.svg" width="99" alt="Portfolio"></a> <a href="https://linkedin.com/in/mh-miyad"><img src="assets/linkedin.svg" width="99" alt="LinkedIn"></a> <a href="mailto:mhmiyad6565@gmail.com"><img src="assets/email.svg" width="83" alt="Email"></a>
+<a href="https://linkedin.com/in/mh-miyad"><img src="assets/contact-linkedin.svg" width="138" alt="LinkedIn"></a> <a href="mailto:mhmiyad6565@gmail.com"><img src="assets/contact-gmail.svg" width="138" alt="Email"></a> <a href="https://portfolio-miyad.vercel.app/"><img src="assets/contact-portfolio.svg" width="138" alt="Portfolio"></a> <a href="https://fb.com/mh-miyad"><img src="assets/contact-facebook.svg" width="138" alt="Facebook"></a>
 
 ## Tech stack
 
@@ -53,21 +53,15 @@ I also use HTML, CSS, GraphQL, Prisma, Socket.IO, .NET, Supabase, Nginx, GitHub 
 
 <picture>
   <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/activity-mobile.svg">
-  <img src="assets/activity.svg" width="100%" alt="Daily contributions, total contributions, current and longest streaks, and stars earned">
+  <img src="assets/activity.svg" width="100%" alt="Daily contribution calendar for the last 365 days">
 </picture>
 
 <!-- github-stats:start -->
 
-| GitHub statistics | Result |
-|:--|--:|
-| Total contributions since Dec 2022 | **11,574** |
-| Current streak | **17 days** |
-| Previous streak | **24 days** |
-| Longest streak | **101 days** |
-| Stars earned | **11** |
-| Contributions in 365 days | **5,625** |
-| Active days in 365 days | **348** |
-| Best day in 365 days · 11 Jul 2026 | **69** |
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/highlights-mobile.svg">
+  <img src="assets/highlights.svg" width="100%" alt="Total contributions — 11,574 (Since Dec 2022) · Current streak — 17 (Days in a row) · Previous streak — 24 (Days in a row) · Longest streak — 101 (Days in a row) · Stars earned — 11 (Public repositories) · Contributions — 5,625 (Last 365 days) · Active days — 348 (Last 365 days) · Best day — 69 (11 Jul 2026 · Past year)">
+</picture>
 
 Updated 29 Dec 2026 UTC · [Public repositories](https://github.com/mh-miyad?tab=repositories)
 
@@ -192,12 +186,10 @@ Signed tiles count participating GitHub accounts. The demo visitor number is ran
 
 <!-- rug-activity:start -->
 
-| Period | Commits | Contributions |
-|:--|--:|--:|
-| Today | **9** | **9** |
-| Yesterday | **0** | **45** |
-| Last 365 days | **95** | **5,625** |
-| 2025 | **235** | **2,906** |
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/periods-mobile.svg">
+  <img src="assets/periods.svg" width="100%" alt="Today — 9 commits, 9 contributions · Yesterday — 0 commits, 45 contributions · Last 365 days — 95 commits, 5,625 contributions · 2025 — 235 commits, 2,906 contributions">
+</picture>
 
 GitHub snapshot · 29 Dec 2026 at 02:01 UTC · Updated daily
 
@@ -211,4 +203,6 @@ The stepped borders and diamond patterns draw on Bangladeshi woven rugs. I turne
 
 Have a project or role in mind? Tell me who will use the software and what they need to do.
 
-[Email](mailto:mhmiyad6565@gmail.com) · [LinkedIn](https://linkedin.com/in/mh-miyad) · [Portfolio](https://portfolio-miyad.vercel.app/) · [Facebook](https://fb.com/mh-miyad) · [Icon credits](assets/CREDITS.md)
+<a href="https://linkedin.com/in/mh-miyad"><img src="assets/contact-linkedin.svg" width="138" alt="LinkedIn"></a> <a href="mailto:mhmiyad6565@gmail.com"><img src="assets/contact-gmail.svg" width="138" alt="Email"></a> <a href="https://portfolio-miyad.vercel.app/"><img src="assets/contact-portfolio.svg" width="138" alt="Portfolio"></a> <a href="https://fb.com/mh-miyad"><img src="assets/contact-facebook.svg" width="138" alt="Facebook"></a>
+
+[Icon credits](assets/CREDITS.md)

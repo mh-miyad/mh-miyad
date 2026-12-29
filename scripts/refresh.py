@@ -1,6 +1,7 @@
 """Refresh the profile from public GitHub data. No third-party runtime packages."""
 import random, os, json, urllib.request, time, datetime as dt, calendar, collections
 from pathlib import Path
+import cards
 from weave import NAVY, CREAM, GOLD, TEAL, RED, BLUE, COLORS, rect, text, hem, motif, doc
 
 OUT=Path(__file__).resolve().parents[1]/'assets'
@@ -56,12 +57,9 @@ def activity_periods(now,counts):
         rows.append((label,commits,contributions))
     return rows
 
-def period_table(now,rows):
-    lines=['| Period | Commits | Contributions |','|:--|--:|--:|']
-    for label,commits,contributions in rows:
-        lines.append(f'| {label} | **{commits:,}** | **{contributions:,}** |')
-    lines.extend(['',f'GitHub snapshot · {now:%d %b %Y at %H:%M} UTC · Updated daily'])
-    return '\n'.join(lines)
+def periods_picture(now,rows):
+    alt=' · '.join(f'{label} — {commits:,} commits, {contributions:,} contributions' for label,commits,contributions in rows)
+    return cards.picture('periods',alt,f'GitHub snapshot · {now:%d %b %Y at %H:%M} UTC · Updated daily')
 
 def repositories(author):
     stars=0
@@ -135,18 +133,20 @@ def summary(counts,stars):
     recent={d:v for d,v in counts.items() if d>=start}
     current,best=streaks(counts)
     peak=max(recent,key=recent.get)
-    return f'''| GitHub statistics | Result |
-|:--|--:|
-| Total contributions since {min(counts):%b %Y} | **{sum(counts.values()):,}** |
-| Current streak | **{duration(current)}** |
-| Previous streak | **{duration(previous_streak(counts))}** |
-| Longest streak | **{best:,} days** |
-| Stars earned | **{stars:,}** |
-| Contributions in 365 days | **{sum(recent.values()):,}** |
-| Active days in 365 days | **{sum(n>0 for n in recent.values())}** |
-| Best day in 365 days · {peak:%d %b %Y} | **{recent[peak]:,}** |
+    return [
+        ('Activity','Total contributions',sum(counts.values()),f'Since {min(counts):%b %Y}'),
+        ('Flame','Current streak',current,'Days in a row'),
+        ('History','Previous streak',previous_streak(counts),'Days in a row'),
+        ('Trophy','Longest streak',best,'Days in a row'),
+        ('Star','Stars earned',stars,'Public repositories'),
+        ('CalendarDays','Contributions',sum(recent.values()),'Last 365 days'),
+        ('CalendarCheck','Active days',sum(n>0 for n in recent.values()),'Last 365 days'),
+        ('TrendingUp','Best day',recent[peak],f'{peak:%d %b %Y} · Past year')]
 
-Updated {end:%d %b %Y} UTC · [Public repositories](https://github.com/mh-miyad?tab=repositories)'''
+def stats_picture(end,stats):
+    alt=' · '.join(f'{label} — {value:,} ({sub})' for _,label,value,sub in stats)
+    return cards.picture('highlights',alt,f'Updated {end:%d %b %Y} UTC · [Public repositories](https://github.com/mh-miyad?tab=repositories)')
+
 def week(counts):
     days=[max(counts)-i*DAY for i in range(7,0,-1)]
     peak=max(1,max(counts.get(d,0) for d in days))
@@ -181,18 +181,9 @@ def activity(counts,stars,mobile=False):
         b+=f'<g><title>{d} · {n} contributions</title>'+rect(round(x,2),y,18.6,18.6,scale[level])+'</g>'
         if d.day==1 and i//7<51:b+=text(round(x,1),302,calendar.month_abbr[d.month],22,'#b6c7e4')
     b+='<g class="shuttle">'+rect(0,251,87,4,GOLD)+rect(87,251,19,4,CREAM)+'</g>'
-    current,best=streaks(counts)
     if mobile:
-        b=rect(0,0,600,442,'#0f1e38')+text(15,36,f'{recent:,} contributions in the last 365 days',26,CREAM,'start',700)+'<g transform="translate(0 18) scale(.5)">'+b[b.index('<g transform="translate(0 68)'):].replace('font-size="22"','font-size="29"')+'</g>'
-    for k,(n,label,sub) in enumerate([(sum(counts.values()),'Total contributions',f'Since {min(counts):%b %Y}'),(current,'Current streak','Days in a row'),(best,'Longest streak','Days in a row'),(stars,'Stars earned','Public originals')]):
-        x=40+296*k
-        if mobile:
-            x=24+293*(k%2)
-            y=228+123*(k//2)
-            b+=text(x,y,f'{n:,}',43,CREAM,'start',700)+text(x,y+31,label,24,GOLD,'start',600)+text(x,y+57,sub,20,'#c7d4e5')
-            continue
-        b+=text(x,370,f'{n:,}',52,CREAM,'start',700)+text(x,407,label,27,GOLD,'start',600)+text(x,437,sub,22,'#c7d4e5')
-    return doc('Contribution calendar and lifetime statistics',600 if mobile else 1200,442 if mobile else 458,b)
+        b=rect(0,0,600,184,'#0f1e38')+text(15,36,f'{recent:,} contributions in the last 365 days',26,CREAM,'start',700)+'<g transform="translate(0 18) scale(.5)">'+b[b.index('<g transform="translate(0 68)'):].replace('font-size="22"','font-size="29"')+'</g>'
+    return doc('Contribution calendar',600 if mobile else 1200,184 if mobile else 320,b)
 def today_tile(counts):
     d=max(counts)-DAY
     n=counts.get(d,0)
@@ -272,11 +263,13 @@ if __name__=='__main__':
     stars,languages=repositories(author)
     people=visitors()
     files={'week':week(counts),'activity-mobile':activity(counts,stars,True),'languages-mobile':chart(languages,True),'activity':activity(counts,stars),'daily':today_tile(counts),'languages':chart(languages),'rug':rug(people,counts)}
+    stats=summary(counts,stars)
+    files.update(cards.render(stats,periods))
     for name,data in files.items():
         (OUT/(name+'.svg')).write_text(data+'\n',encoding='utf-8')
-    report=summary(counts,stars)
+    report=stats_picture(max(counts),stats)
     readme=OUT.parent/'README.md'
     body=readme.read_text(encoding='utf-8')
     body=replace_section(body,'github-stats',report)
-    body=replace_section(body,'rug-activity',period_table(now,periods))
+    body=replace_section(body,'rug-activity',periods_picture(now,periods))
     readme.write_text(body,encoding='utf-8')
