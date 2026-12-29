@@ -182,7 +182,7 @@ def official_logo():
     target=OUT/'royex.svg'
     if target.exists():return
     try:
-        with urllib.request.urlopen('https://www.royex.ae/images/logo.png',timeout=12) as response:
+        with urllib.request.urlopen(urllib.request.Request('https://www.royex.ae/images/logo.png',headers={'User-Agent':'Miyad-Profile/1.0'}),timeout=12) as response:
             raw=response.read(100000)
         if not raw.startswith(b'\x89PNG\r\n\x1a\n') or len(raw)>=100000:raise ValueError('Unexpected logo format')
         data=base64.b64encode(raw).decode('ascii')

@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profile.yml"
+      - "README.md"
       - "scripts/refresh.py"
   workflow_dispatch:
   schedule:

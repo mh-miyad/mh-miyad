@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="155" height="62" viewBox="0 0 155 62"><title>Blue</title>
+    <defs><linearGradient id="s" x2="1" y2=".4"><stop stop-color="#4df6ef"/><stop offset=".48" stop-color="#219aff"/><stop offset="1" stop-color="#975bff"/></linearGradient>
+    <linearGradient id="fold" x2="1" y2="1"><stop stop-color="#1371ff"/><stop offset=".65" stop-color="#6056ff"/><stop offset="1" stop-color="#121942"/></linearGradient>
+    <radialGradient id="h"><stop stop-color="#122c6e"/><stop offset="1" stop-color="#030a17"/></radialGradient></defs>
+    <style>text{font-family:Arial,Helvetica,sans-serif}@media(prefers-reduced-motion:no-preference){.run{stroke-dasharray:60 1200;animation:r 7s linear infinite}@keyframes r{to{stroke-dashoffset:-1260}}.p{animation:p 4s ease-in-out infinite alternate}@keyframes p{to{opacity:.32}}}</style><rect width="155" height="62" rx="12" fill="#8bb1ff"/><text x="77" y="41" fill="#061731" font-size="27" font-weight="700" text-anchor="middle">Blue</text></svg>
