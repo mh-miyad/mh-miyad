@@ -1,16 +1,95 @@
-<img src="assets/orbit.gif" width="100%" alt="An orbital view of South Asia with a signal over Bangladesh">
+<img src="assets/woven.svg" width="100%" alt="Mahamudul Hasan Miyad — Full-Stack and AI Engineer">
 
-# Mahamudul Hasan Miyad
+### I build software for shops, hospitals and finance teams.
 
-<img src="assets/icons/status.svg" width="18" alt=""> **Open to full-stack, AI and forward deployed engineering roles**
+I'm **Mahamudul Hasan Miyad**, a full-stack and AI engineer based in Dhaka, Bangladesh. Since 2022, I've worked on **50+ production projects** for teams in Bangladesh, the UAE and Qatar.
 
-I'm a **full-stack and AI engineer in Dhaka, Bangladesh**, and the founder of [XiomTech](https://xiomtech.net/). I build accounting tools, retail systems and AI assistants for teams in Bangladesh, the UAE and Qatar.
+- **Founder and Lead Engineer at [XiomTech](https://xiomtech.net/)** · I work with business owners from the first demo through deployment and support.
+- **Currently building** [M0](https://mzero.xiomtech.net) for AI accounting and [OpenDeploy](https://github.com/mh-miyad/OpenDeploy) for self-hosted deployments.
+- **Previously at [Royex Technologies](https://royex.ae/)** · I built interfaces for live chat, fleet tracking and ticketing with the Dubai team.
 
-Since 2022, I've worked on **50+ production projects**. I work directly with business owners, write the software and run it after launch. Most of my client work is under NDA. Here are the products I can share.
+<img src="assets/icons/status.svg" width="16" alt=""> Open to full-stack, AI and forward deployed engineering roles.
 
-<img src="assets/icons/Globe.svg" width="18" alt=""> [Portfolio](https://portfolio-miyad.vercel.app/) &nbsp; &nbsp; <img src="assets/icons/BriefcaseBusiness.svg" width="18" alt=""> [LinkedIn](https://linkedin.com/in/mh-miyad) &nbsp; &nbsp; <img src="assets/icons/Mail.svg" width="18" alt=""> [Email](mailto:mhmiyad6565@gmail.com)
+<a href="https://portfolio-miyad.vercel.app/"><img src="assets/portfolio.svg" width="99" alt="Portfolio"></a> <a href="https://linkedin.com/in/mh-miyad"><img src="assets/linkedin.svg" width="99" alt="LinkedIn"></a> <a href="mailto:mhmiyad6565@gmail.com"><img src="assets/email.svg" width="83" alt="Email"></a>
 
-## <img src="assets/icons/PanelsTopLeft.svg" width="23" alt=""> Selected work
+## Tech stack
+
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/tools-mobile.svg">
+  <img src="assets/tools.svg" width="100%" alt="Languages, frontend and AI, backend and databases, cloud infrastructure and developer tools">
+</picture>
+
+<details>
+<summary>Full list of technologies</summary>
+
+<img src="assets/icons/Laptop.svg" width="18" alt=""> **Web and mobile**  
+TypeScript, JavaScript, Next.js, React, React Native, Redux, Tailwind CSS and shadcn/ui
+
+<img src="assets/icons/Network.svg" width="18" alt=""> **AI applications**  
+Python, LangChain, LangGraph, OpenAI, Model Context Protocol (MCP), RAG and OCR
+
+<img src="assets/icons/CodeXml.svg" width="18" alt=""> **APIs and services**  
+Node.js, NestJS and Express
+
+<img src="assets/icons/Database.svg" width="18" alt=""> **Data and caching**  
+PostgreSQL, MySQL, MongoDB and Redis
+
+<img src="assets/icons/Cloud.svg" width="18" alt=""> **Infrastructure**  
+Linux, Docker, AWS, Cloudflare, Vercel, Coolify, Dokploy and Git
+
+I also use HTML, CSS, GraphQL, Prisma, Socket.IO, .NET, Supabase, Nginx, GitHub Actions and Postman. I publish Android apps through Google Play.
+
+</details>
+
+## GitHub activity
+
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/activity-mobile.svg">
+  <img src="assets/activity.svg" width="100%" alt="Daily contributions, total contributions, current and longest streaks, and stars earned">
+</picture>
+
+### Motif of the day
+
+The large tile shows the last complete UTC day. The six smaller tiles show the previous six days. Busier days unlock more stitches.
+
+<img src="assets/daily.svg" width="100%" alt="Daily patterns with dates and contribution counts for the last seven complete days">
+
+### Top languages by commit
+
+My commits on the default branches of [my public repositories](https://github.com/mh-miyad?tab=repositories), grouped by each repository's primary language. Forks are excluded.
+
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/languages-mobile.svg">
+  <img src="assets/languages.svg" width="100%" alt="Top languages by authored commit count and share of total public commits">
+</picture>
+
+<details>
+<summary>How the numbers are calculated</summary>
+
+The calendar shows 365 days. Total contributions and streaks use GitHub's contribution history from the date I joined. An unfinished day with no contributions keeps yesterday's streak until midnight UTC. Stars are summed across my public, non-fork repositories. The chart shows up to seven languages. Percentages include all counted commits, even in repositories without a primary language.
+
+[Daily refresh workflow](https://github.com/mh-miyad/mh-miyad/actions/workflows/profile.yml) · [Calculation code](scripts/refresh.py)
+
+</details>
+
+## Sign my rug
+
+Choose a colour and submit the prefilled public issue without changing its title. Your GitHub username and a unique tile will appear after the next daily refresh. Close your matching issues to remove the tile.
+
+<a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Red&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/red.svg" width="14%" alt="Red"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Blue&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/blue.svg" width="14%" alt="Blue"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Green&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/green.svg" width="14%" alt="Green"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Gold&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/gold.svg" width="14%" alt="Gold"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Purple&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/purple.svg" width="14%" alt="Purple"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Ivory&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/ivory.svg" width="14%" alt="Ivory"></a>
+
+<img src="assets/rug.svg" width="100%" alt="Visitor rug, one tile per participating GitHub account">
+
+### About this design
+
+The stepped borders and diamond patterns draw on Bangladeshi woven rugs. I turned the same shapes into a record of my daily GitHub activity. [Previous orbital banner](assets/orbit.gif) · [Icon credits](assets/CREDITS.md)
+
+## Selected work
+
+**[M0](https://mzero.xiomtech.net)** reads receipts and prepares accounts. **[AllPOS](https://github.com/mh-miyad/AllPOS-releases/releases)** keeps selling offline. **[XiomCare](https://xiomcare.xiomtech.net)** connects hospital departments. **[OpenDeploy](https://github.com/mh-miyad/OpenDeploy)** manages self-hosted apps.
+
+<details>
+<summary>Project details, architecture and product links</summary>
 
 ### <img src="assets/icons/ReceiptText.svg" width="18" alt=""> M0 · AI accounting for small businesses
 
@@ -59,24 +138,10 @@ I built a multi-tenant point-of-sale and e-commerce platform for paying customer
 
 </details>
 
-## <img src="assets/icons/Layers.svg" width="23" alt=""> Engineering stack
+</details>
 
-<img src="assets/stack.svg" width="100%" alt="Core tools across the application stack">
-
-<img src="assets/icons/Laptop.svg" width="18" alt=""> **Web and mobile**  
-TypeScript, JavaScript, Next.js, React, React Native, Redux, Tailwind CSS and shadcn/ui
-
-<img src="assets/icons/Network.svg" width="18" alt=""> **AI applications**  
-Python, LangChain, LangGraph, OpenAI, Model Context Protocol (MCP), RAG and OCR
-
-<img src="assets/icons/CodeXml.svg" width="18" alt=""> **APIs and services**  
-Node.js, NestJS and Express
-
-<img src="assets/icons/Database.svg" width="18" alt=""> **Data and caching**  
-PostgreSQL, MySQL, MongoDB and Redis
-
-<img src="assets/icons/Cloud.svg" width="18" alt=""> **Infrastructure**  
-Linux, Docker, AWS, Cloudflare, Vercel, Coolify, Dokploy and Git
+<details>
+<summary>Experience at XiomTech, Royex Technologies and Lumen Soft Tech</summary>
 
 ## <img src="assets/icons/BriefcaseBusiness.svg" width="23" alt=""> Experience
 
@@ -99,11 +164,10 @@ I delivered **45+ responsive pages and 60+ reusable React and TypeScript compone
 
 I built React and Express applications, optimized MongoDB queries and deployed services on AWS, Render and Vercel.
 
-## <img src="assets/icons/Activity.svg" width="23" alt=""> GitHub activity
+</details>
 
-[![Contribution calendar and activity summary for mh-miyad](assets/activity.svg)](https://github.com/mh-miyad?tab=overview)
-
-[Browse my repositories](https://github.com/mh-miyad?tab=repositories) &nbsp; / &nbsp; [View public activity](https://github.com/mh-miyad)
+<details>
+<summary>Education and awards</summary>
 
 ## <img src="assets/icons/GraduationCap.svg" width="23" alt=""> Education and recognition
 
@@ -119,11 +183,7 @@ I studied accounting at Green University of Bangladesh in 2023 before leaving to
 
 </details>
 
-## <img src="assets/icons/Orbit.svg" width="23" alt=""> Leave a star in my universe
-
-<img src="assets/sky.svg" width="100%" alt="Visitor constellation for this GitHub profile">
-
-[Add your star](https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20star&body=Please%20add%20my%20star%20to%20the%20visitor%20map.) by submitting the prefilled public issue. Keep its title unchanged. Each account gets one point on the map after the next refresh. Close your issue to remove it on a future refresh.
+</details>
 
 ## <img src="assets/icons/MessagesSquare.svg" width="23" alt=""> Get in touch
 
