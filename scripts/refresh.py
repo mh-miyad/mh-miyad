@@ -83,7 +83,7 @@ def streaks(counts):
         current+=1
         d-=DAY
     return current,best
-def activity(counts,stars):
+def activity(counts,stars,mobile=False):
     today=max(counts)
     start=today-364*DAY
     first=start-DAY*((start.weekday()+1)%7)
@@ -106,10 +106,17 @@ def activity(counts,stars):
         if d.day==1 and i//7<51:b+=text(round(x,1),302,calendar.month_abbr[d.month],22,'#b6c7e4')
     b+='<g class="shuttle">'+rect(0,251,87,4,GOLD)+rect(87,251,19,4,CREAM)+'</g>'
     current,best=streaks(counts)
+    if mobile:
+        b=rect(0,0,600,442,'#0f1e38')+text(15,36,f'{recent:,} contributions in the last 365 days',26,CREAM,'start',700)+'<g transform="translate(0 18) scale(.5)">'+b[b.index('<g transform="translate(0 68)'):].replace('font-size="22"','font-size="29"')+'</g>'
     for k,(n,label,sub) in enumerate([(sum(counts.values()),'Total contributions',f'Since {min(counts):%b %Y}'),(current,'Current streak','Days in a row'),(best,'Longest streak','Days in a row'),(stars,'Stars earned','Public originals')]):
         x=40+296*k
+        if mobile:
+            x=24+293*(k%2)
+            y=228+123*(k//2)
+            b+=text(x,y,f'{n:,}',43,CREAM,'start',700)+text(x,y+31,label,24,GOLD,'start',600)+text(x,y+57,sub,20,'#c7d4e5')
+            continue
         b+=text(x,370,f'{n:,}',52,CREAM,'start',700)+text(x,407,label,27,GOLD,'start',600)+text(x,437,sub,22,'#c7d4e5')
-    return doc('Contribution calendar and lifetime statistics',1200,458,b)
+    return doc('Contribution calendar and lifetime statistics',600 if mobile else 1200,442 if mobile else 458,b)
 def today_tile(counts):
     d=max(counts)-DAY
     n=counts.get(d,0)
@@ -123,12 +130,21 @@ def today_tile(counts):
         b+=rect(x,117,130,122,NAVY)+motif(x+65,178,7,day,amount,c,8)
         b+=text(x+65,268,day.strftime('%b %d'),24,CREAM,'middle',600)+text(x+65,297,amount,22,GOLD,'middle')
     return doc('Last complete UTC day and six preceding days',1200,314,b)
-def chart(langs):
+def chart(langs,mobile=False):
     total=sum(langs.values())
-    rows=langs.most_common(7)
+    rows=[(k,v) for k,v in langs.most_common() if k!='Unclassified'][:7]
     h=44+len(rows)*50
     b=rect(0,0,1200,h,'#0f1e38')
     if not rows:return doc('Languages',1200,80,rect(0,0,1200,80,NAVY)+text(30,50,'No matching public commits yet.'))
+    if mobile:
+        h=30+len(rows)*76
+        b=rect(0,0,600,h,'#0f1e38')
+        for i,(name,n) in enumerate(rows):
+            y=39+i*76
+            b+=text(24,y,name,25,CREAM,'start',600)+text(572,y,f'{n:,}  ({n/total:.1%})',24,CREAM,'end')
+            width=max(3,round(540*n/rows[0][1]))
+            b+=rect(24,y+13,550,18,NAVY)+rect(24,y+13,width,18,RED)+rect(24+width,y+13,5,18,GOLD)
+        return doc('Top languages',600,h,b)
     for i,(name,n) in enumerate(rows):
         y=22+i*50
         b+=text(246,y+25,name,24 if len(name)<16 else 18,CREAM,'end',600)
@@ -150,11 +166,12 @@ def rug(people):
             b+=rect(x,y,136,147,'#101d37')+text(x+68,y+68,'Your tile',24,CREAM,'middle',700)+text(x+68,y+99,'goes here',21,GOLD,'middle')
         else:
             b+=''.join(rect(x,y+6+k*6,138,1.6,'#516585') for k in range(23))
-    return doc('Visitor rug',1200,height,hem(1200,height,b,15))
+    title=f'{len(people)} visitor'+('' if len(people)==1 else 's')+' woven in so far'
+    return doc('Visitor rug',1200,height+60,rect(0,0,1200,60,'#0f1e38')+text(20,40,title,29,CREAM,'start',600)+'<g transform="translate(0 60)">'+hem(1200,height,b,15)+'</g>')
 if __name__=='__main__':
     author,counts=history()
     stars,languages=repositories(author)
     people=visitors()
-    files={'activity':activity(counts,stars),'daily':today_tile(counts),'languages':chart(languages),'rug':rug(people)}
+    files={'activity-mobile':activity(counts,stars,True),'languages-mobile':chart(languages,True),'activity':activity(counts,stars),'daily':today_tile(counts),'languages':chart(languages),'rug':rug(people)}
     for name,data in files.items():
         (OUT/(name+'.svg')).write_text(data+'\n',encoding='utf-8')
