@@ -97,7 +97,7 @@ My commits on the default branches of [my public repositories](https://github.co
 <details>
 <summary>How the numbers are calculated</summary>
 
-The calendar shows 365 days. Total contributions and streaks use GitHub's contribution history from the date I joined. An unfinished day with no contributions keeps yesterday's streak until midnight UTC. Stars are summed across my public, non-fork repositories. The chart shows up to seven languages. Percentages include all counted commits, even in repositories without a primary language.
+The calendar shows 365 days. Commits are the commit contributions GitHub credits to my account. Contributions also include other activities such as issues, pull requests and reviews. Previous streak means the most recent completed run of consecutive active days. Total contributions and streaks use GitHub's contribution history from the date I joined. An unfinished day with no contributions keeps yesterday's streak until midnight UTC. Stars are summed across my public, non-fork repositories. The chart shows up to seven languages. Percentages include all counted commits, even in repositories without a primary language.
 
 [Daily refresh workflow](https://github.com/mh-miyad/mh-miyad/actions/workflows/profile.yml) · [Calculation code](scripts/refresh.py)
 
@@ -183,7 +183,17 @@ Choose a colour and submit the prefilled public issue without changing its title
 
 <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Red&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/red.svg" width="14%" alt="Red"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Blue&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/blue.svg" width="14%" alt="Blue"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Green&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/green.svg" width="14%" alt="Green"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Gold&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/gold.svg" width="14%" alt="Gold"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Purple&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/purple.svg" width="14%" alt="Purple"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Ivory&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/ivory.svg" width="14%" alt="Ivory"></a>
 
-<img src="assets/rug.svg" width="100%" alt="Visitor rug, one tile per participating GitHub account">
+<img src="assets/rug.svg" width="100%" alt="Signed tiles, demo visitors, current streak, previous streak and longest streak">
+
+Signed tiles count participating GitHub accounts. The demo visitor number is randomly generated at each refresh.
+
+### Commits and contributions
+
+<!-- rug-activity:start -->
+
+[View my contribution history](https://github.com/mh-miyad?tab=overview)
+
+<!-- rug-activity:end -->
 
 ### About this design
 

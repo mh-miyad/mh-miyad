@@ -1,5 +1,5 @@
 """Refresh the profile from public GitHub data. No third-party runtime packages."""
-import os, json, urllib.request, time, datetime as dt, calendar, collections
+import random, os, json, urllib.request, time, datetime as dt, calendar, collections
 from pathlib import Path
 from weave import NAVY, CREAM, GOLD, TEAL, RED, BLUE, COLORS, rect, text, hem, motif, doc
 
@@ -19,8 +19,7 @@ def api(url,body=None):
             time.sleep(3*(attempt+1))
 def query(q,**vars):
     return api('graphql',{'query':q,'variables':vars})['data']['user']
-def history():
-    now=dt.datetime.now(dt.timezone.utc)
+def history(now):
     profile=query('{user(login:"mh-miyad"){id createdAt}}')
     joined=dt.date.fromisoformat(profile['createdAt'][:10])
     counts={}
@@ -36,6 +35,34 @@ def history():
                 if joined<=d<=now.date() and d.year==year:counts[d]=day['contributionCount']
     if len(counts)!=(now.date()-joined).days+1:raise ValueError('Incomplete account history')
     return profile['id'],counts
+def activity_periods(now,counts):
+    today=now.date()
+    yesterday=today-DAY
+    year=today.year-1
+    periods=[
+        ('Today',today,today),
+        ('Yesterday',yesterday,yesterday),
+        ('Last 365 days',today-364*DAY,today),
+        (str(year),dt.date(year,1,1),dt.date(year,12,31))]
+    rows=[]
+    for label,start,end in periods:
+        start_time=f'{start}T00:00:00Z'
+        end_time=now.strftime('%Y-%m-%dT%H:%M:%SZ') if end==today else f'{end}T23:59:59Z'
+        result=query('''query($start:DateTime!,$end:DateTime!){user(login:"mh-miyad"){
+            contributionsCollection(from:$start,to:$end){totalCommitContributions}
+        }}''',start=start_time,end=end_time)
+        commits=result['contributionsCollection']['totalCommitContributions']
+        contributions=sum(n for d,n in counts.items() if start<=d<=end)
+        rows.append((label,commits,contributions))
+    return rows
+
+def period_table(now,rows):
+    lines=['| Period | Commits | Contributions |','|:--|--:|--:|']
+    for label,commits,contributions in rows:
+        lines.append(f'| {label} | **{commits:,}** | **{contributions:,}** |')
+    lines.extend(['',f'GitHub snapshot · {now:%d %b %Y at %H:%M} UTC · Updated daily'])
+    return '\n'.join(lines)
+
 def repositories(author):
     stars=0
     languages=collections.Counter()
@@ -86,6 +113,22 @@ def streaks(counts):
         current+=1
         d-=DAY
     return current,best
+def previous_streak(counts):
+    # Skip an active run (including the grace period for an unfinished day).
+    current,_=streaks(counts)
+    d=max(counts)
+    if not counts[d]:d-=DAY
+    d-=current*DAY
+    while d in counts and not counts[d]:d-=DAY
+    length=0
+    while counts.get(d,0):
+        length+=1
+        d-=DAY
+    return length
+
+def duration(n):
+    return f'{n:,} day' if n==1 else f'{n:,} days'
+
 def summary(counts,stars):
     end=max(counts)
     start=end-364*DAY
@@ -95,7 +138,8 @@ def summary(counts,stars):
     return f'''| GitHub statistics | Result |
 |:--|--:|
 | Total contributions since {min(counts):%b %Y} | **{sum(counts.values()):,}** |
-| Current streak | **{current:,} days** |
+| Current streak | **{duration(current)}** |
+| Previous streak | **{duration(previous_streak(counts))}** |
 | Longest streak | **{best:,} days** |
 | Stars earned | **{stars:,}** |
 | Contributions in 365 days | **{sum(recent.values()):,}** |
@@ -184,7 +228,7 @@ def chart(langs,mobile=False):
         b+=rect(266,y,633,32,NAVY)+rect(266,y,width,32,RED)+rect(266+width,y,5,32,GOLD)+rect(274+width,y,4,32,TEAL)
         b+=text(930,y+25,f'{n:,}   ({n/total:.1%})',25)
     return doc('Public default branch commits by repository language',1200,h,b)
-def rug(people):
+def rug(people,counts):
     rows=max(1,(len(people)+8)//8)
     height=56+151*rows
     b=rect(30,0,1140,height,NAVY)
@@ -198,23 +242,41 @@ def rug(people):
             b+=rect(x,y,136,147,'#101d37')+text(x+68,y+68,'Your tile',24,CREAM,'middle',700)+text(x+68,y+99,'goes here',21,GOLD,'middle')
         else:
             b+=''.join(rect(x,y+6+k*6,138,1.6,'#516585') for k in range(23))
-    title=f'{len(people)} visitor'+('' if len(people)==1 else 's')+' woven in so far'
-    return doc('Visitor rug',1200,height+60,rect(0,0,1200,60,'#0f1e38')+text(20,40,title,29,CREAM,'start',600)+'<g transform="translate(0 60)">'+hem(1200,height,b,15)+'</g>')
+    current,longest=streaks(counts)
+    demo=random.randint(20,100)
+    header=rect(0,0,1200,66,'#0f1e38')
+    header+=text(32,44,f'{len(people)} signed '+('tile' if len(people)==1 else 'tiles'),30,CREAM,'start',600)
+    header+=text(1168,44,f'Demo visitors · {demo}',30,GOLD,'end',600)
+    strip=rect(0,0,1200,136,'#0f1e38')
+    for i,(label,n) in enumerate([('Current streak',current),('Previous streak',previous_streak(counts)),('Longest streak',longest)]):
+        x=200+400*i
+        if i:strip+=rect(i*400,25,2,86,'#35496b')
+        strip+=text(x,57,duration(n),43,CREAM,'middle',700)+text(x,104,label,29,GOLD,'middle',600)
+    body=header+f'<g transform="translate(0 66)">{hem(1200,height,b,15)}</g>'
+    body+=f'<g transform="translate(0 {height+66})">{strip}</g>'
+    return doc('Signed tiles, simulated visitors and contribution streaks',1200,height+202,body)
+
+def replace_section(body,key,report):
+    start=f'<!-- {key}:start -->'
+    end=f'<!-- {key}:end -->'
+    if body.count(start)!=1 or body.count(end)!=1:
+        raise ValueError('Expected a single marker pair for '+key)
+    before,block=body.split(start)
+    after=block.split(end,1)[1]
+    return before+start+'\n\n'+report+'\n\n'+end+after
+
 if __name__=='__main__':
-    author,counts=history()
+    now=dt.datetime.now(dt.timezone.utc)
+    author,counts=history(now)
+    periods=activity_periods(now,counts)
     stars,languages=repositories(author)
     people=visitors()
-    files={'week':week(counts),'activity-mobile':activity(counts,stars,True),'languages-mobile':chart(languages,True),'activity':activity(counts,stars),'daily':today_tile(counts),'languages':chart(languages),'rug':rug(people)}
+    files={'week':week(counts),'activity-mobile':activity(counts,stars,True),'languages-mobile':chart(languages,True),'activity':activity(counts,stars),'daily':today_tile(counts),'languages':chart(languages),'rug':rug(people,counts)}
     for name,data in files.items():
         (OUT/(name+'.svg')).write_text(data+'\n',encoding='utf-8')
     report=summary(counts,stars)
     readme=OUT.parent/'README.md'
     body=readme.read_text(encoding='utf-8')
-    start='<!-- github-stats:start -->'
-    end='<!-- github-stats:end -->'
-    if body.count(start)==body.count(end)==1:
-        before,block=body.split(start)
-        after=block.split(end,1)[1]
-        readme.write_text(before+start+'\n\n'+report+'\n\n'+end+after,encoding='utf-8')
-    else:
-        print(report)
+    body=replace_section(body,'github-stats',report)
+    body=replace_section(body,'rug-activity',period_table(now,periods))
+    readme.write_text(body,encoding='utf-8')
