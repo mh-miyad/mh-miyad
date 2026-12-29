@@ -2,11 +2,22 @@
 
 ### I build business software and mobile apps.
 
-I'm **Mahamudul Hasan Miyad**, a full-stack and AI engineer based in Dhaka, Bangladesh. Since 2022, I've worked on **50+ production projects** for teams in Bangladesh, the UAE and Qatar.
+I'm **Mahamudul Hasan Miyad**, a full-stack and AI engineer based in Dhaka, Bangladesh. I build accounting, retail and healthcare software for teams in **Bangladesh, the UAE and Qatar**.
 
-- **Founder and Lead Engineer at [XiomTech](https://xiomtech.net/)** · I work with business owners from the first demo through deployment and support.
-- **Currently building** [M0](https://mzero.xiomtech.net) for AI accounting with OCR and LangGraph, and [OpenDeploy](https://github.com/mh-miyad/OpenDeploy) for self-hosted deployments.
-- **Previously at [Royex Technologies](https://royex.ae/)** · I built interfaces for live chat, fleet tracking and ticketing with the Dubai team.
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/experience-mobile.svg">
+  <img src="assets/experience.svg" width="100%" alt="5+ years of experience, 50+ production projects and 3 countries served">
+</picture>
+
+#### What I work on
+
+<a href="https://xiomtech.net/"><img src="assets/brand/xiom.png" width="25" align="center" alt="XiomTech logo"></a> &nbsp; **Founder & Lead Engineer at [XiomTech](https://xiomtech.net/)** · I lead projects from the first demo to launch and support.
+
+<a href="https://mzero.xiomtech.net/"><img src="assets/brand/m0.png" width="25" align="center" alt="M0 logo"></a> &nbsp; **[M0](https://mzero.xiomtech.net/)** · I use OCR and LangGraph to turn receipts into accounting records.
+
+<a href="https://github.com/mh-miyad/OpenDeploy"><img src="assets/brand/deploy.svg" width="25" align="center" alt="OpenDeploy logo"></a> &nbsp; **[OpenDeploy](https://github.com/mh-miyad/OpenDeploy)** · I build tools to deploy apps and databases on your own server.
+
+<a href="https://www.royex.ae/"><img src="assets/royex.svg" width="75" align="center" alt="Royex logo"></a> &nbsp; **Previously at [Royex Technologies](https://www.royex.ae/)** · I built chat, fleet tracking and ticketing interfaces for a Dubai team.
 
 <img src="assets/icons/status.svg" width="16" alt=""> Open to full-stack, AI and forward deployed engineering roles.
 
