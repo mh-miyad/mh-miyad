@@ -1,6 +1,6 @@
 # Visual credits
 
-The profile banner uses a custom M ribbon and animated lines based on Miyad's profile colours. The activity panels are generated from GitHub data by [refresh.py](../scripts/refresh.py).
+The profile banner uses a woven border and geometric motifs inspired by Bangladeshi rugs. The activity panels are generated from GitHub data by [refresh.py](../scripts/refresh.py).
 
 The company and product marks are used to identify the corresponding projects and workplaces. The Royex header mark is from [Royex Technologies](https://www.royex.ae/images/logo.png). The deployment screen and simplified symbol are based on [OpenDeploy](https://github.com/mh-miyad/OpenDeploy).
 

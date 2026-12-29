@@ -1,14 +1,45 @@
-<img src="assets/signature.svg" width="100%" alt="Mahamudul Hasan Miyad · Full-Stack and AI Engineer · Dhaka, Bangladesh">
+<img src="assets/woven.svg" width="100%" alt="Mahamudul Hasan Miyad — Full-Stack and AI Engineer">
 
 ### I build business software and mobile apps.
 
-I'm **Mahamudul Hasan Miyad**, founder and lead engineer at [XiomTech](https://xiomtech.net/). Since 2022, I've worked on **50+ production projects** for teams in Bangladesh, the UAE and Qatar. I take projects from the first conversation with a business owner through deployment and support.
+I'm **Mahamudul Hasan Miyad**, a full-stack and AI engineer based in Dhaka, Bangladesh. Since 2022, I've worked on **50+ production projects** for teams in Bangladesh, the UAE and Qatar.
 
-My current focus is [M0](https://mzero.xiomtech.net), where I use OCR and LangGraph to turn receipts into accounting records, and [OpenDeploy](https://github.com/mh-miyad/OpenDeploy), a tool for deploying apps on your own server.
+- **Founder and Lead Engineer at [XiomTech](https://xiomtech.net/)** · I work with business owners from the first demo through deployment and support.
+- **Currently building** [M0](https://mzero.xiomtech.net) for AI accounting with OCR and LangGraph, and [OpenDeploy](https://github.com/mh-miyad/OpenDeploy) for self-hosted deployments.
+- **Previously at [Royex Technologies](https://royex.ae/)** · I built interfaces for live chat, fleet tracking and ticketing with the Dubai team.
 
 <img src="assets/icons/status.svg" width="16" alt=""> Open to full-stack, AI and forward deployed engineering roles.
 
-<a href="https://portfolio-miyad.vercel.app/"><img src="assets/portfolio-link.svg" width="98" alt="Portfolio"></a> <a href="https://linkedin.com/in/mh-miyad"><img src="assets/linkedin-link.svg" width="98" alt="LinkedIn"></a> <a href="mailto:mhmiyad6565@gmail.com"><img src="assets/email-link.svg" width="85" alt="Email"></a>
+<a href="https://portfolio-miyad.vercel.app/"><img src="assets/portfolio.svg" width="99" alt="Portfolio"></a> <a href="https://linkedin.com/in/mh-miyad"><img src="assets/linkedin.svg" width="99" alt="LinkedIn"></a> <a href="mailto:mhmiyad6565@gmail.com"><img src="assets/email.svg" width="83" alt="Email"></a>
+
+## Tech stack
+
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/tools-mobile.svg">
+  <img src="assets/tools.svg" width="100%" alt="Languages, frontend and AI, backend and databases, cloud infrastructure and developer tools">
+</picture>
+
+<details>
+<summary>Full list of technologies</summary>
+
+<img src="assets/icons/Laptop.svg" width="18" alt=""> **Web and mobile**  
+TypeScript, JavaScript, Next.js, React, React Native, Redux, Tailwind CSS and shadcn/ui
+
+<img src="assets/icons/Network.svg" width="18" alt=""> **AI applications**  
+Python, LangChain, LangGraph, OpenAI, Model Context Protocol (MCP), RAG and OCR
+
+<img src="assets/icons/CodeXml.svg" width="18" alt=""> **APIs and services**  
+Node.js, NestJS and Express
+
+<img src="assets/icons/Database.svg" width="18" alt=""> **Data and caching**  
+PostgreSQL, MySQL, MongoDB and Redis
+
+<img src="assets/icons/Cloud.svg" width="18" alt=""> **Infrastructure**  
+Linux, Docker, AWS, Cloudflare, Vercel, Coolify, Dokploy and Git
+
+I also use HTML, CSS, GraphQL, Prisma, Socket.IO, .NET, Supabase, Nginx, GitHub Actions and Postman. I publish Android apps through Google Play.
+
+</details>
 
 ## Recent work
 
@@ -19,6 +50,11 @@ My current focus is [M0](https://mzero.xiomtech.net), where I use OCR and LangGr
 | <img src="assets/brand/zentel.png" width="60" alt="Zentel"> | **Zentel** · A React Native communications app for calls, messaging and virtual numbers. |
 
 ## GitHub activity
+
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/activity-mobile.svg">
+  <img src="assets/activity.svg" width="100%" alt="Daily contributions, total contributions, current and longest streaks, and stars earned">
+</picture>
 
 <!-- github-stats:start -->
 
@@ -36,16 +72,34 @@ Updated 29 Dec 2026 UTC · [Public repositories](https://github.com/mh-miyad?tab
 
 <!-- github-stats:end -->
 
-<img src="assets/calendar.svg" width="100%" alt="Daily contributions over the past 365 days">
+### Motif of the day
+
+The large tile shows the last complete UTC day. The six smaller tiles show the previous six days. Busier days unlock more stitches.
+
+<img src="assets/daily.svg" width="100%" alt="Daily patterns with dates and contribution counts for the last seven complete days">
+
+<details>
+<summary>Weekly contribution breakdown</summary>
 
 <img src="assets/week.svg" width="100%" alt="Contribution counts for the last seven complete UTC days">
 
+</details>
+
+### Top languages by commit
+
+My commits on the default branches of [my public repositories](https://github.com/mh-miyad?tab=repositories), grouped by each repository's primary language. Forks are excluded.
+
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/languages-mobile.svg">
+  <img src="assets/languages.svg" width="100%" alt="Top languages by authored commit count and share of total public commits">
+</picture>
+
 <details>
-<summary>How I count contributions, streaks and stars</summary>
+<summary>How the numbers are calculated</summary>
 
-The totals come from GitHub's contribution calendar, starting with the month I joined. A streak counts consecutive days with contributions. If today is still empty, yesterday's streak remains until midnight UTC. Stars earned are the stars other accounts have given my public, non-fork repositories.
+The calendar shows 365 days. Total contributions and streaks use GitHub's contribution history from the date I joined. An unfinished day with no contributions keeps yesterday's streak until midnight UTC. Stars are summed across my public, non-fork repositories. The chart shows up to seven languages. Percentages include all counted commits, even in repositories without a primary language.
 
-[Daily refresh](https://github.com/mh-miyad/mh-miyad/actions/workflows/profile.yml) · [Calculation code](scripts/refresh.py)
+[Daily refresh workflow](https://github.com/mh-miyad/mh-miyad/actions/workflows/profile.yml) · [Calculation code](scripts/refresh.py)
 
 </details>
 
@@ -104,44 +158,6 @@ I developed a multi-tenant retail and e-commerce system for paying customers in 
 
 </details>
 
-## Tech stack
-
-<picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/suite-mobile.svg">
-  <img src="assets/suite.svg" width="100%" alt="36 technologies across web and mobile development, AI, databases and cloud infrastructure">
-</picture>
-
-<details>
-<summary>Full list of technologies</summary>
-
-<img src="assets/icons/Laptop.svg" width="18" alt=""> **Web and mobile**  
-TypeScript, JavaScript, Next.js, React, React Native, Redux, Tailwind CSS and shadcn/ui
-
-<img src="assets/icons/Network.svg" width="18" alt=""> **AI applications**  
-Python, LangChain, LangGraph, OpenAI, Model Context Protocol (MCP), RAG and OCR
-
-<img src="assets/icons/CodeXml.svg" width="18" alt=""> **APIs and services**  
-Node.js, NestJS and Express
-
-<img src="assets/icons/Database.svg" width="18" alt=""> **Data and caching**  
-PostgreSQL, MySQL, MongoDB and Redis
-
-<img src="assets/icons/Cloud.svg" width="18" alt=""> **Infrastructure**  
-Linux, Docker, AWS, Cloudflare, Vercel, Coolify, Dokploy and Git
-
-I also use HTML, CSS, GraphQL, Prisma, Socket.IO, .NET, Supabase, Nginx, GitHub Actions and Postman. I publish Android apps through Google Play.
-
-</details>
-
-### Top languages by commit
-
-My commits on the default branches of public repositories I own, grouped by each repository's primary language. Forks are excluded. Percentages include repositories without a primary language.
-
-<picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/languages-v2-mobile.svg">
-  <img src="assets/languages-v2.svg" width="100%" alt="Top seven repository languages by authored commits and percentage">
-</picture>
-
 <details>
 <summary>Education and awards</summary>
 
@@ -161,13 +177,17 @@ I studied accounting at Green University of Bangladesh in 2023 before leaving to
 
 </details>
 
-## Visitor guestbook
+## Sign my rug
 
-Pick a colour and submit the prefilled public issue without changing its title. Your GitHub username and a personalised waveform will appear after the next daily refresh. Close your matching issues to remove it.
+Choose a colour and submit the prefilled public issue without changing its title. Your GitHub username and a unique tile will appear after the next daily refresh. Close your matching issues to remove the tile.
 
-<a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20signal%20-%20Cyan&amp;body=Display%20my%20GitHub%20username%20on%20the%20public%20guestbook."><img src="assets/signal-cyan.svg" width="15%" alt="Cyan"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20signal%20-%20Blue&amp;body=Display%20my%20GitHub%20username%20on%20the%20public%20guestbook."><img src="assets/signal-blue.svg" width="15%" alt="Blue"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20signal%20-%20Mint&amp;body=Display%20my%20GitHub%20username%20on%20the%20public%20guestbook."><img src="assets/signal-mint.svg" width="15%" alt="Mint"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20signal%20-%20Amber&amp;body=Display%20my%20GitHub%20username%20on%20the%20public%20guestbook."><img src="assets/signal-amber.svg" width="15%" alt="Amber"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20signal%20-%20Violet&amp;body=Display%20my%20GitHub%20username%20on%20the%20public%20guestbook."><img src="assets/signal-violet.svg" width="15%" alt="Violet"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20signal%20-%20Rose&amp;body=Display%20my%20GitHub%20username%20on%20the%20public%20guestbook."><img src="assets/signal-rose.svg" width="15%" alt="Rose"></a>
+<a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Red&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/red.svg" width="14%" alt="Red"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Blue&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/blue.svg" width="14%" alt="Blue"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Green&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/green.svg" width="14%" alt="Green"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Gold&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/gold.svg" width="14%" alt="Gold"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Purple&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/purple.svg" width="14%" alt="Purple"></a> <a href="https://github.com/mh-miyad/mh-miyad/issues/new?title=Weave%20my%20tile%20-%20Ivory&amp;body=Please%20show%20my%20GitHub%20username%20on%20the%20public%20visitor%20rug."><img src="assets/ivory.svg" width="14%" alt="Ivory"></a>
 
-<img src="assets/signals.svg" width="100%" alt="Guestbook of visitor waveforms">
+<img src="assets/rug.svg" width="100%" alt="Visitor rug, one tile per participating GitHub account">
+
+### About this design
+
+The stepped borders and diamond patterns draw on Bangladeshi woven rugs. I turned the same shapes into a record of my daily GitHub activity. [How the patterns are drawn](scripts/weave.py)
 
 ## Get in touch
 

@@ -1,18 +1,7 @@
 """Refresh the profile from public GitHub data. No third-party runtime packages."""
 import os, json, urllib.request, time, datetime as dt, calendar, collections
 from pathlib import Path
-from xml.sax.saxutils import escape
-import hashlib, math
-COLORS={'Cyan':'#48e3ff','Blue':'#8bb1ff','Mint':'#64e8bc','Amber':'#ffbd60','Violet':'#cb9aff','Rose':'#ff9fb5'}
-BG='#081223'
-INK='#ecf5ff'
-def text(x,y,t,size=24,c=INK,anchor='start',weight=500):
-    return f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="Arial,sans-serif" font-size="{size}" font-weight="{weight}" fill="{c}">{escape(str(t))}</text>'
-def rect(x,y,w,h,c,r=0):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}"/>'
-def svg(title,w,h,s):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><title>{escape(title)}</title><style>@media(prefers-reduced-motion:no-preference){{.pulse{{animation:p 3s ease-in-out infinite alternate}}@keyframes p{{to{{opacity:.45}}}}}}</style>'+rect(0,0,w,h,BG,19)+s+'</svg>'
-
+from weave import NAVY, CREAM, GOLD, TEAL, RED, BLUE, COLORS, rect, text, hem, motif, doc
 
 OUT=Path(__file__).resolve().parents[1]/'assets'
 DAY=dt.timedelta(days=1)
@@ -70,9 +59,11 @@ def repositories(author):
 def visitors():
     people={}
     page=1
-    options={'Add my signal - '+c:c for c in COLORS}
-    options.update({'Weave my tile - '+c:k for c,k in zip(['Red','Blue','Green','Gold','Purple','Ivory'],['Rose','Blue','Mint','Amber','Violet','Cyan'])})
+    options={'Weave my tile - '+c:c for c in COLORS}
     options['Add my star']='Blue'
+    # Keep existing guestbook entries from the waveform version.
+    options.update({'Add my signal - '+k:v for k,v in zip(
+        ['Rose','Blue','Mint','Amber','Violet','Cyan'],['Red','Blue','Green','Gold','Purple','Ivory'])})
     while True:
         items=api(f'repos/mh-miyad/mh-miyad/issues?state=open&sort=created&direction=desc&per_page=100&page={page}')
         for issue in items:
@@ -112,77 +103,109 @@ def summary(counts,stars):
 | Best day in 365 days · {peak:%d %b %Y} | **{recent[peak]:,}** |
 
 Updated {end:%d %b %Y} UTC · [Public repositories](https://github.com/mh-miyad?tab=repositories)'''
-def activity(counts):
-    end=max(counts)
-    start=end-364*DAY
-    first=start-DAY*((start.weekday()+1)%7)
-    palette=['#182943','#244993','#416eed','#24ace9','#5ff5db']
-    b=text(34,51,'Contribution calendar',32,INK,'start',700)
-    b+=text(836,48,'Less',23)
-    for k,c in enumerate(palette):b+=rect(902+25*k,29,19,19,c,4)
-    b+=text(1041,48,'More',23)
-    last=-4
-    for i in range(371):
-        d=first+i*DAY
-        if d<start or d>end:continue
-        x=35+(i//7)*20
-        y=84+(i%7)*20
-        n=counts.get(d,0)
-        c=palette[sum(n>=k for k in (1,6,15,30))]
-        b+=f'<g><title>{d} · {n} contributions</title>'+rect(x,y,17,17,c,4)+'</g>'
-        if d.day==1 and i//7<51 and i//7-last>=3:
-            b+=text(x,256,calendar.month_abbr[d.month],22,'#b9cbe3')
-            last=i//7
-    return svg('Daily contribution calendar',1130,284,b)
 def week(counts):
     days=[max(counts)-i*DAY for i in range(7,0,-1)]
     peak=max(1,max(counts.get(d,0) for d in days))
-    b=text(35,49,'Last seven complete days',30,INK,'start',600)
-    b+=text(1086,49,str(sum(counts.get(d,0) for d in days))+' contributions',28,'#6ae5dc','end',600)
+    b=text(52,54,'Last seven complete days',30,CREAM,'start',600)
+    b+=text(1070,54,str(sum(counts.get(d,0) for d in days))+' contributions',28,GOLD,'end',600)
     for i,d in enumerate(days):
         n=counts.get(d,0)
         x=103+i*153
         bar=round(99*n/peak)
-        b+=rect(x-49,207-bar,98,max(bar,2),'#42e4d5' if n==peak else '#5186f6',6)
-        b+=text(x,194-bar,n,25,INK,'middle',600)+text(x,248,d.strftime('%b %d'),24,'#c2d5e7','middle')
-    return svg('Contributions over the last seven full days',1130,279,b)
+        b+=rect(x-49,207-bar,98,max(bar,2),GOLD if n==peak else TEAL)
+        b+=text(x,194-bar,n,25,CREAM,'middle',600)+text(x,248,d.strftime('%b %d'),24,'#c2d5e7','middle')
+    return doc('Contributions over the last seven full days',1130,279,hem(1130,279,rect(30,12,1070,255,NAVY)+b,11))
+def activity(counts,stars,mobile=False):
+    today=max(counts)
+    start=today-364*DAY
+    first=start-DAY*((start.weekday()+1)%7)
+    recent=sum(n for d,n in counts.items() if start<=d<=today)
+    b=rect(0,0,1200,458,'#0f1e38')
+    b+=text(35,46,f'{recent:,} contributions in the last 365 days',32,CREAM,'start',700)
+    scale=['#263c66','#5469a6','#7c9dd7','#b9d4ef',CREAM]
+    b+=text(895,43,'Less',21)
+    for i,c in enumerate(scale):b+=rect(957+25*i,25,19,19,c)
+    b+=text(1098,43,'More',21)
+    b+=f'<g transform="translate(0 68)">'+hem(1200,202,rect(30,10,1140,182,NAVY),13)+'</g>'
+    for i in range(371):
+        d=first+i*DAY
+        if not start<=d<=today:continue
+        x=57+20.55*(i//7)
+        n=counts.get(d,0)
+        y=97+21*(i%7)
+        level=sum(n>=k for k in (1,6,15,30))
+        b+=f'<g><title>{d} · {n} contributions</title>'+rect(round(x,2),y,18.6,18.6,scale[level])+'</g>'
+        if d.day==1 and i//7<51:b+=text(round(x,1),302,calendar.month_abbr[d.month],22,'#b6c7e4')
+    b+='<g class="shuttle">'+rect(0,251,87,4,GOLD)+rect(87,251,19,4,CREAM)+'</g>'
+    current,best=streaks(counts)
+    if mobile:
+        b=rect(0,0,600,442,'#0f1e38')+text(15,36,f'{recent:,} contributions in the last 365 days',26,CREAM,'start',700)+'<g transform="translate(0 18) scale(.5)">'+b[b.index('<g transform="translate(0 68)'):].replace('font-size="22"','font-size="29"')+'</g>'
+    for k,(n,label,sub) in enumerate([(sum(counts.values()),'Total contributions',f'Since {min(counts):%b %Y}'),(current,'Current streak','Days in a row'),(best,'Longest streak','Days in a row'),(stars,'Stars earned','Public originals')]):
+        x=40+296*k
+        if mobile:
+            x=24+293*(k%2)
+            y=228+123*(k//2)
+            b+=text(x,y,f'{n:,}',43,CREAM,'start',700)+text(x,y+31,label,24,GOLD,'start',600)+text(x,y+57,sub,20,'#c7d4e5')
+            continue
+        b+=text(x,370,f'{n:,}',52,CREAM,'start',700)+text(x,407,label,27,GOLD,'start',600)+text(x,437,sub,22,'#c7d4e5')
+    return doc('Contribution calendar and lifetime statistics',600 if mobile else 1200,442 if mobile else 458,b)
+def today_tile(counts):
+    d=max(counts)-DAY
+    n=counts.get(d,0)
+    b=rect(0,0,1200,314,'#0f1e38')
+    b+=hem(320,314,rect(30,6,260,302,NAVY)+motif(160,157,11,d,n,GOLD,11),13)
+    b+=text(350,49,d.strftime('%A, %B %d'),38,CREAM,'start',700)+text(350,91,f'{n} contributions',27,TEAL)
+    for i,c in enumerate(COLORS.values()):
+        day=d-(6-i)*DAY
+        amount=counts.get(day,0)
+        x=351+i*140
+        b+=rect(x,117,130,122,NAVY)+motif(x+65,178,7,day,amount,c,8)
+        b+=text(x+65,268,day.strftime('%b %d'),24,CREAM,'middle',600)+text(x+65,297,amount,22,GOLD,'middle')
+    return doc('Last complete UTC day and six preceding days',1200,314,b)
 def chart(langs,mobile=False):
     total=sum(langs.values())
     rows=[(k,v) for k,v in langs.most_common() if k!='Unclassified'][:7]
-    w=600 if mobile else 1130
-    pitch=78 if mobile else 56
-    b=''
+    h=44+len(rows)*50
+    b=rect(0,0,1200,h,'#0f1e38')
+    if not rows:return doc('Languages',1200,80,rect(0,0,1200,80,NAVY)+text(30,50,'No matching public commits yet.'))
+    if mobile:
+        h=30+len(rows)*76
+        b=rect(0,0,600,h,'#0f1e38')
+        for i,(name,n) in enumerate(rows):
+            y=39+i*76
+            b+=text(24,y,name,25,CREAM,'start',600)+text(572,y,f'{n:,}  ({n/total:.1%})',24,CREAM,'end')
+            width=max(3,round(540*n/rows[0][1]))
+            b+=rect(24,y+13,550,18,NAVY)+rect(24,y+13,width,18,RED)+rect(24+width,y+13,5,18,GOLD)
+        return doc('Top languages',600,h,b)
     for i,(name,n) in enumerate(rows):
-        y=44+i*pitch
-        width=538 if mobile else 590
-        b+=text(32 if mobile else 221,y,name,24,INK,'start' if mobile else 'end',600)
-        b+=text(w-32,y,f'{n:,}  ({n/total:.1%})',24,'#d6e6ff','end')
-        left=31 if mobile else 249
-        top=y+13 if mobile else y-20
-        b+=rect(left,top,width,16,'#1b2b47',8)+rect(left,top,max(6,round(width*n/rows[0][1])),16,['#4ee5d5','#46bcff','#618bff','#9385ff','#b493ff','#c2bcff','#8dd6ef'][i],8)
-    return svg('Commits by repository language',w,44+len(rows)*pitch,b)
-def signals(people):
-    h=160+((max(1,len(people))-1)//5)*129
-    b=''
-    if not people:
-        b=text(37,66,'Visitor signals',36,INK,'start',700)+text(38,112,'Be the first to sign.',26,'#a9bfe0')
-        for i in range(76):
-            v=5+round(46*abs(math.sin(i*.21))**3*(i%8+4)/12)
-            b+=f'<g class="pulse" style="animation-delay:-{i/12}s">'+rect(431+i*8,80-v,4,2*v,'#5af4e1' if i<38 else '#8785ff',2)+'</g>'
-    for i,(name,c) in enumerate(people):
-        x=35+(i%5)*214
-        y=70+129*(i//5)
-        for j,value in enumerate(hashlib.sha256(name.lower().encode()).digest()):
-            v=3+value%34
-            b+=rect(x+j*6,y-v,4,2*v,COLORS[c],2)
-        b+=text(x+95,y+72,name if len(name)<17 else name[:14]+'…',20,INK,'middle')
-    return svg('Guestbook signatures',1060,h,b)
+        y=22+i*50
+        b+=text(246,y+25,name,24 if len(name)<16 else 18,CREAM,'end',600)
+        width=max(3,round(615*n/rows[0][1]))
+        b+=rect(266,y,633,32,NAVY)+rect(266,y,width,32,RED)+rect(266+width,y,5,32,GOLD)+rect(274+width,y,4,32,TEAL)
+        b+=text(930,y+25,f'{n:,}   ({n/total:.1%})',25)
+    return doc('Public default branch commits by repository language',1200,h,b)
+def rug(people):
+    rows=max(1,(len(people)+8)//8)
+    height=56+151*rows
+    b=rect(30,0,1140,height,NAVY)
+    for i in range(rows*8):
+        x,y=40+i%8*140,28+i//8*151
+        if i<len(people):
+            user,color=people[i]
+            b+=rect(x,y,136,147,'#101d37')+motif(x+68,y+59,7,user,24,COLORS[color],7)
+            b+=text(x+68,y+135,user if len(user)<=13 else user[:11]+'…',17,CREAM,'middle')
+        elif i==len(people):
+            b+=rect(x,y,136,147,'#101d37')+text(x+68,y+68,'Your tile',24,CREAM,'middle',700)+text(x+68,y+99,'goes here',21,GOLD,'middle')
+        else:
+            b+=''.join(rect(x,y+6+k*6,138,1.6,'#516585') for k in range(23))
+    title=f'{len(people)} visitor'+('' if len(people)==1 else 's')+' woven in so far'
+    return doc('Visitor rug',1200,height+60,rect(0,0,1200,60,'#0f1e38')+text(20,40,title,29,CREAM,'start',600)+'<g transform="translate(0 60)">'+hem(1200,height,b,15)+'</g>')
 if __name__=='__main__':
     author,counts=history()
     stars,languages=repositories(author)
     people=visitors()
-    graphics={'calendar':activity(counts),'week':week(counts),'languages-v2':chart(languages),'languages-v2-mobile':chart(languages,True),'signals':signals(people)}
-    for name,data in graphics.items():
+    files={'week':week(counts),'activity-mobile':activity(counts,stars,True),'languages-mobile':chart(languages,True),'activity':activity(counts,stars),'daily':today_tile(counts),'languages':chart(languages),'rug':rug(people)}
+    for name,data in files.items():
         (OUT/(name+'.svg')).write_text(data+'\n',encoding='utf-8')
     report=summary(counts,stars)
     readme=OUT.parent/'README.md'
