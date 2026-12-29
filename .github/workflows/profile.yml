@@ -5,6 +5,7 @@ on:
     paths:
       - ".github/workflows/profile.yml"
       - "scripts/refresh.py"
+      - "scripts/weave.py"
   workflow_dispatch:
   schedule:
     - cron: '17 19 * * *'
@@ -29,7 +30,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/activity.svg assets/sky.svg
+          git add assets/activity.svg assets/daily.svg assets/languages.svg assets/rug.svg
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh contribution calendar and visitor map'
             git push
