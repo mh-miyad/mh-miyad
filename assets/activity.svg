@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="120" viewBox="0 0 1080 120"><title>GitHub activity</title><style>text{font-family:Arial,sans-serif;fill:#eff6ff}.small{font-size:19px;fill:#a5bedc}
+@media(prefers-reduced-motion:no-preference){
+.comet{animation:sweep 12s linear infinite}
+@keyframes sweep{0%{transform:translateX(-100px)}65%,100%{transform:translateX(1200px)}}
+.star{animation:pulse 3s ease-in-out infinite alternate}
+@keyframes pulse{to{opacity:.35}}}</style><rect width="1080" height="120" fill="#060f1e" rx="16"/><text x="36" y="53" font-size="31">View my contribution history on GitHub</text><text x="36" y="91" font-size="21">The calendar will appear after the first workflow run.</text></svg>

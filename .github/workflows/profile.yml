@@ -1,0 +1,36 @@
+name: Refresh profile graphics
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile.yml"
+      - "scripts/refresh.py"
+  workflow_dispatch:
+  schedule:
+    - cron: '17 19 * * *'
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'mh-miyad/mh-miyad'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Generate SVG files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh.py
+      - name: Save changed graphics only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/activity.svg assets/sky.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh contribution calendar and visitor map'
+            git push
+          fi

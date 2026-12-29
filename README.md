@@ -1,265 +1,132 @@
-<div align="center">
-  <img src="./github-img.png" alt="Mahamudul Hasan Miyad - Full-Stack and AI Engineer" width="100%" style="border-radius: 12px;" />
-</div>
+<img src="assets/orbit.gif" width="100%" alt="An orbital view of South Asia with a signal over Bangladesh">
 
-<h1 align="center">Hi 👋, I'm Mahamudul Hasan Miyad</h1>
-<h3 align="center">Full-Stack and AI Engineer | Founder and Lead Engineer @XiomTech | Product Builder</h3>
+# Mahamudul Hasan Miyad
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+Products+is+My+Passion;Full-Stack+and+AI+Engineer;Next.js+%7C+NestJS+%7C+LangGraph;Working+with+International+Clients" alt="Typing SVG" />
-</p>
+<img src="assets/icons/status.svg" width="18" alt=""> **Open to full-stack, AI and forward deployed engineering roles**
 
-<p align="center">
-  <a href="https://portfolio-miyad.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-FF5722?style=for-the-badge&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:mhmiyad6565@gmail.com">
-    <img src="https://img.shields.io/badge/📧_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/mh-miyad" target="_blank">
-    <img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="tel:+8801879042507">
-    <img src="https://img.shields.io/badge/📱_%2B8801879042507-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
-  </a>
-</p>
+I'm a **full-stack and AI engineer in Dhaka, Bangladesh**, and the founder of [XiomTech](https://xiomtech.net/). I build accounting tools, retail systems and AI assistants for teams in Bangladesh, the UAE and Qatar.
 
----
+Since 2022, I've worked on **50+ production projects**. I work directly with business owners, write the software and run it after launch. Most of my client work is under NDA. Here are the products I can share.
 
-## 🎯 About Me
+<img src="assets/icons/Globe.svg" width="18" alt=""> [Portfolio](https://portfolio-miyad.vercel.app/) &nbsp; &nbsp; <img src="assets/icons/BriefcaseBusiness.svg" width="18" alt=""> [LinkedIn](https://linkedin.com/in/mh-miyad) &nbsp; &nbsp; <img src="assets/icons/Mail.svg" width="18" alt=""> [Email](mailto:mhmiyad6565@gmail.com)
 
-> **"Building Products is My Passion"**
+## <img src="assets/icons/PanelsTopLeft.svg" width="23" alt=""> Selected work
 
-I'm a **Full-Stack and AI Engineer** with about **5 years** of professional experience (since January 2022) and **50+ production projects** for international clients, most of them under NDA. I work mainly in **TypeScript** with **Next.js, NestJS and PostgreSQL**, and I build LLM-powered features with **LangChain, LangGraph, RAG and MCP**.
+### <img src="assets/icons/ReceiptText.svg" width="18" alt=""> M0 · AI accounting for small businesses
 
-As founder of **XiomTech**, my independent software studio, I take business problems from the first discovery call through architecture, deployment and support, for clients in Bangladesh, the UAE and Qatar.
+<img src="assets/receipt.svg" width="100%" alt="M0 receipt processing from upload and OCR through LangGraph to review">
 
-- 🔭 **Currently building:** M0 (AI accounting software) and client systems at **XiomTech**
-- 🌱 **Learning:** System Design, Distributed Systems, AI Evaluation
-- 💡 **Passion:** Building products that solve real problems for real businesses
-- 👯 **Open to:** Forward Deployed / Full-Stack / AI Engineering roles and collaborations
-- 💬 **Ask me about:** Next.js, NestJS, PostgreSQL, LangGraph, multi-tenant SaaS, Docker and VPS deployment
+A business owner can upload a receipt, ask a question about spending and review the underlying transactions. I built the receipt workflow with OCR and LangGraph so it can resume after an interruption.
 
----
+- **Accounting** · Double-entry ledgers, profit and loss statements, balance sheets and cash flow reports.
+- **Payments** · Multiple currencies, credit sales, bKash, Nagad and PayNow.
+- **Access** · Each business has its own data and five user roles.
 
-## 💼 Professional Experience
+[Open M0 on the web](https://mzero.xiomtech.net) &nbsp; / &nbsp; [Get M0 on Google Play](https://play.google.com/store/apps/details?id=com.mzero.m0)
 
-### 🏢 **Founder and Lead Engineer** @ XiomTech (independent software studio)
-*November 2025 - Present | Dhaka, Bangladesh*
+### <img src="assets/icons/Monitor.svg" width="18" alt=""> XiomOS AllPOS · Offline retail software
 
-- 🔹 Work directly with business owners: technical discovery, product demos, scoping, delivery and support
-- 🔹 Took five products from zero to one: **M0**, **XiomCare**, **Tutor AI**, a **school ERP** and **XiomOS AllPOS**
-- 🔹 Built **XiomPOS**, a multi-tenant POS and e-commerce platform with paying customers in Bangladesh, Dubai and Qatar
-- 🔹 Run production infrastructure on Linux VPS servers with Docker, Coolify and Dokploy
+When a shop loses its internet connection, the cashier can keep selling. The desktop app syncs sales to the cloud when the connection returns. I built it for auto parts and electronics stores.
 
-### 🏢 **Frontend Developer** @ [Royex Technologies](https://royex.ae/)
-*August 2023 - July 2025 | Dubai, UAE (Remote)*
+[Download AllPOS releases](https://github.com/mh-miyad/AllPOS-releases/releases)
 
-- 🔹 **Eyaana AI:** frontend for a conversational AI sales agent on WhatsApp and web chat (real-time chat console, AI-to-human handover, analytics, multilingual support)
-- 🔹 **Fleeto:** frontend features for a real-time GPS tracking and fleet management platform
-- 🔹 **EvensPro:** event management screens for ticketing, RSVP and attendee management
-- 🔹 Delivered 45+ responsive pages and 60+ reusable React and TypeScript components with teams in Dubai
+### <img src="assets/icons/Hospital.svg" width="18" alt=""> XiomCare · Hospital management
 
-### 🏢 **Full Stack Developer** @ Lumen Soft Tech Limited
-*January 2022 - November 2023 | Dhaka, Bangladesh*
+I connected outpatient queues, inpatient beds, medical records and digital prescriptions across branches. The lab imports HL7 records, and the pharmacy prioritizes stock that expires first. The system supports ten staff roles across 16 module groups.
 
-- 🔹 Built and maintained full-stack MERN applications (React, Node.js, Express, MongoDB)
-- 🔹 Optimised MongoDB queries and API response times; deployed projects on Vercel, Render and AWS
-- 🔹 Named **Best Employee of the Year (2022)**
+[Explore XiomCare](https://xiomcare.xiomtech.net) &nbsp; / &nbsp; Next.js · NestJS · PostgreSQL
 
----
+### <img src="assets/icons/Server.svg" width="18" alt=""> OpenDeploy · Self-hosted deployments
 
-## 🚀 Featured Projects
+I'm building a way to deploy and manage applications on a VPS using Docker Swarm.
 
-### 🧾 **M0** | Global AI Accounting Software (flagship)
-[![Live](https://img.shields.io/badge/🌐_Live-mzero.xiomtech.net-6366F1?style=flat-square)](https://mzero.xiomtech.net)
-[![Google Play](https://img.shields.io/badge/▶_Google_Play-M0-34A853?style=flat-square)](https://play.google.com/store/apps/details?id=com.mzero.m0)
+[View OpenDeploy on GitHub](https://github.com/mh-miyad/OpenDeploy)
 
-Cloud accounting, invoicing and POS for small and cross-border businesses, on web and Android.
+<details>
+<summary><strong>More work in education, retail and e-commerce</strong></summary>
 
-- ✅ Double-entry ledger, P&L, balance sheet, cash flow, tax summaries, inventory and credit sales
-- ✅ AI assistant that answers questions about a business's own transactions, plus an AI weekly digest
-- ✅ Invoice and receipt reading with OCR and a resumable LangGraph workflow
-- ✅ Multi-tenant: per-business data isolation, 5 roles, multi-currency, bKash, Nagad and PayNow
+#### Tutor AI
 
-**🛠️ Tech Stack:** `Next.js` `LangChain` `LangGraph` `OCR` `Android`
+Students can ask questions about their own notes and work through math problems step by step. I use embeddings and retrieval-augmented generation (RAG) to find relevant passages, then stream a grade-appropriate explanation using LangGraph.
 
----
+#### School ERP
 
-### 🏥 **XiomCare** | Hospital Management System
-[![Live](https://img.shields.io/badge/🌐_Live-xiomcare.xiomtech.net-06B6D4?style=flat-square)](https://xiomcare.xiomtech.net)
+I built the [school portal](https://edu.xiomtech.net) for Global International School &amp; College in Dhaka. Families can pay admission fees through bKash or Nagad. Staff can administer online exams and issue marksheets that schools can verify by QR code.
 
-Multi-branch hospital and clinic management system with 16 module groups.
+#### XiomPOS and e-commerce
 
-- ✅ OPD and queue management, IPD and beds, EMR and digital prescriptions
-- ✅ Laboratory (LIS) with HL7 import, radiology, pharmacy with FEFO dispensing, blood bank
-- ✅ Billing, insurance (TPA), double-entry accounting, HRM and telemedicine
-- ✅ Role-based access control with 10 roles; cloud or on-premise deployment
+I built a multi-tenant point-of-sale and e-commerce platform for paying customers in Bangladesh, Dubai and Qatar. Other client projects include [Pokobai](https://pokobai.com), Kry International and Flipomart.
 
-**🛠️ Tech Stack:** `Next.js` `NestJS` `PostgreSQL`
+</details>
 
----
+## <img src="assets/icons/Layers.svg" width="23" alt=""> Engineering stack
 
-### 🎓 **Tutor AI** | AI Study Assistant
+<img src="assets/stack.svg" width="100%" alt="Core tools across the application stack">
 
-AI helper for students from Class 5 to university: study notes, step-by-step math solving and subject Q&A.
+<img src="assets/icons/Laptop.svg" width="18" alt=""> **Web and mobile**  
+TypeScript, JavaScript, Next.js, React, React Native, Redux, Tailwind CSS and shadcn/ui
 
-- ✅ LangGraph agent workflow with tool calling and structured outputs
-- ✅ RAG over the student's own notes with embeddings and a vector database
-- ✅ Grade-aware explanations and real-time streaming responses
+<img src="assets/icons/Network.svg" width="18" alt=""> **AI applications**  
+Python, LangChain, LangGraph, OpenAI, Model Context Protocol (MCP), RAG and OCR
 
-**🛠️ Tech Stack:** `Next.js` `NestJS` `LangChain` `LangGraph`
+<img src="assets/icons/CodeXml.svg" width="18" alt=""> **APIs and services**  
+Node.js, NestJS and Express
 
----
+<img src="assets/icons/Database.svg" width="18" alt=""> **Data and caching**  
+PostgreSQL, MySQL, MongoDB and Redis
 
-### 🏫 **School ERP** | Client Deployment
-[![Live](https://img.shields.io/badge/🌐_Live-edu.xiomtech.net-EC4899?style=flat-square)](https://edu.xiomtech.net)
+<img src="assets/icons/Cloud.svg" width="18" alt=""> **Infrastructure**  
+Linux, Docker, AWS, Cloudflare, Vercel, Coolify, Dokploy and Git
 
-School portal for Global International School & College, Dhaka: online admissions with bKash and Nagad payment, proctored online exams, results and QR-verified marksheets.
+## <img src="assets/icons/BriefcaseBusiness.svg" width="23" alt=""> Experience
 
-**🛠️ Tech Stack:** `Next.js`
+### XiomTech · Founder and Lead Engineer
+**November 2025 – present** · Dhaka, Bangladesh
 
----
+I scope projects with business owners, build the first working version and manage deployment and support. My current focus is M0 and client systems running on Linux servers.
 
-### 💼 **XiomOS AllPOS** | Offline-First Desktop POS
-[![Releases](https://img.shields.io/badge/⬇_Releases-v1.0.1-6366F1?style=flat-square)](https://github.com/mh-miyad/AllPOS-releases/releases)
+### [Royex Technologies](https://royex.ae/) · Frontend Developer
+**August 2023 – July 2025** · Dubai, UAE · Remote
 
-Offline-first point of sale for auto parts and electronics shops. Keeps selling without internet, syncs to the cloud when back online, and auto-updates in the background.
+I delivered **45+ responsive pages and 60+ reusable React and TypeScript components** with the Dubai team.
 
----
+- **Eyaana AI** · Built a multilingual chat console where a person can take over a WhatsApp or web conversation from an AI sales agent.
+- **Fleeto** · Developed real-time GPS tracking and fleet management interfaces.
+- **EvensPro** · Built ticketing, RSVP and attendee management screens.
 
-### 🛒 **Other client work**
-E-commerce and business sites for clients including [Pokobai](https://pokobai.com), Kry International and Flipomart, plus Eyaana AI, Fleeto and EvensPro at Royex Technologies.
+### Lumen Soft Tech Limited · Full Stack Developer
+**January 2022 – November 2023** · Dhaka, Bangladesh
 
----
+I built React and Express applications, optimized MongoDB queries and deployed services on AWS, Render and Vercel.
 
-## 🛠️ Technical Skills
+## <img src="assets/icons/Activity.svg" width="23" alt=""> GitHub activity
 
-### **Languages**
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
+[![Contribution calendar and activity summary for mh-miyad](assets/activity.svg)](https://github.com/mh-miyad?tab=overview)
 
-### **AI and LLM**
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" alt="MCP" />
-  <img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge" alt="RAG" />
-</p>
+[Browse my repositories](https://github.com/mh-miyad?tab=repositories) &nbsp; / &nbsp; [View public activity](https://github.com/mh-miyad)
 
-### **Frontend**
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI" />
-</p>
+## <img src="assets/icons/GraduationCap.svg" width="23" alt=""> Education and recognition
 
-### **Backend and Databases**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" alt="Express.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
+I'm studying **Computer Science at the University of the People** (B.S., expected 2028). My current interests are distributed systems, system design and AI evaluation.
 
-### **Cloud and DevOps**
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+<img src="assets/icons/Award.svg" width="18" alt=""> **Best Employee of the Year** · Lumen Soft Tech, 2022  
+<img src="assets/icons/Award.svg" width="18" alt=""> **Creative Front End Developer of the Month** · 2023
 
----
+<details>
+<summary>Earlier education</summary>
 
-## 📊 GitHub Statistics
+I studied accounting at Green University of Bangladesh in 2023 before leaving to work in software full time. I earned a GPA of 5.00 in my Higher Secondary Certificate.
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mh-miyad&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mh-miyad&layout=compact&langs_count=7&theme=tokyonight" />
-</p>
+</details>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mh-miyad&theme=tokyonight" alt="GitHub Streak" />
-</p>
+## <img src="assets/icons/Orbit.svg" width="23" alt=""> Leave a star in my universe
 
----
+<img src="assets/sky.svg" width="100%" alt="Visitor constellation for this GitHub profile">
 
-## 📈 Contribution Graph
+[Add your star](https://github.com/mh-miyad/mh-miyad/issues/new?title=Add%20my%20star&body=Please%20add%20my%20star%20to%20the%20visitor%20map.) by submitting the prefilled public issue. Keep its title unchanged. Each account gets one point on the map after the next refresh. Close your issue to remove it on a future refresh.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mh-miyad&theme=tokyo-night" alt="Contribution Graph" />
-</p>
+## <img src="assets/icons/MessagesSquare.svg" width="23" alt=""> Get in touch
 
----
+For a role or project, tell me who will use the software and which part of their work you want to improve.
 
-## 🎓 Education
-
-**B.S. in Computer Science** (online, in progress)  
-*University of the People* | 2025 - 2028 (expected)
-
-**BBA in Accounting** (discontinued to work full-time as a software engineer)  
-*Green University of Bangladesh* | 2023
-
-**Higher Secondary Certificate (HSC)** | GPA 5.00 (A+)
-
----
-
-## 🏆 Awards and Recognition
-
-| Award | Year |
-|-------|------|
-| 🏆 **Best Employee of the Year**, Lumen Soft Tech | 2022 |
-| 🥇 **Creative Front End Developer of the Month** | 2023 |
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/mh-miyad" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://fb.com/mh-miyad" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://portfolio-miyad.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:mhmiyad6565@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/mh-miyad" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-## 💭 Developer Philosophy
-
-> "Building great products isn't just about writing code. It's about understanding people, solving problems and creating experiences that matter."
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mh-miyad&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
-<h3 align="center">Let's Build Something Useful Together! 🚀</h3>
-
-<p align="center">
-  <i>Open to full-time engineering roles, freelance projects and collaborations</i>
-</p>
+<img src="assets/icons/Mail.svg" width="18" alt=""> [mhmiyad6565@gmail.com](mailto:mhmiyad6565@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://linkedin.com/in/mh-miyad) &nbsp; / &nbsp; [Facebook](https://fb.com/mh-miyad)
