@@ -60,7 +60,7 @@ I also use HTML, CSS, GraphQL, Prisma, Socket.IO, .NET, Supabase, Nginx, GitHub 
 
 <picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/highlights-mobile.svg">
-  <img src="assets/highlights.svg" width="100%" alt="Total contributions — 11,574 (Since Dec 2022) · Current streak — 17 (Days in a row) · Previous streak — 24 (Days in a row) · Longest streak — 101 (Days in a row) · Stars earned — 11 (Public repositories) · Contributions — 5,625 (Last 365 days) · Active days — 348 (Last 365 days) · Best day — 69 (11 Jul 2026 · Past year)">
+  <img src="assets/highlights.svg" width="100%" alt="Total contributions — 11,575 (Since Dec 2022) · Current streak — 17 (Days in a row) · Previous streak — 24 (Days in a row) · Longest streak — 101 (Days in a row) · Stars earned — 11 (Public repositories) · Contributions — 5,626 (Last 365 days) · Active days — 348 (Last 365 days) · Best day — 69 (11 Jul 2026 · Past year)">
 </picture>
 
 Updated 29 Dec 2026 UTC · [Public repositories](https://github.com/mh-miyad?tab=repositories)
@@ -188,10 +188,10 @@ Signed tiles count participating GitHub accounts. The demo visitor number is ran
 
 <picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/periods-mobile.svg">
-  <img src="assets/periods.svg" width="100%" alt="Today — 9 commits, 9 contributions · Yesterday — 0 commits, 45 contributions · Last 365 days — 95 commits, 5,625 contributions · 2025 — 235 commits, 2,906 contributions">
+  <img src="assets/periods.svg" width="100%" alt="Today — 10 commits, 10 contributions · Yesterday — 0 commits, 45 contributions · Last 365 days — 96 commits, 5,626 contributions · 2025 — 235 commits, 2,906 contributions">
 </picture>
 
-GitHub snapshot · 29 Dec 2026 at 02:01 UTC · Updated daily
+GitHub snapshot · 29 Dec 2026 at 02:05 UTC · Updated daily
 
 <!-- rug-activity:end -->
 
