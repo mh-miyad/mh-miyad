@@ -92,7 +92,7 @@ I developed a multi-tenant retail and e-commerce system for paying customers in 
 | Company | Role and work |
 |:---:|:---|
 | <img src="assets/brand/xiom.png" width="62" alt="XiomTech"> | **[XiomTech](https://xiomtech.net/) · Founder and Lead Engineer**<br>November 2025 – present · Dhaka, Bangladesh<br>I scope projects, build the first release and manage Linux servers, deployments and customer support. |
-| <img src="https://www.royex.ae/images/logo.png" width="112" alt="Royex Technologies"> | **[Royex Technologies](https://www.royex.ae/) · Frontend Developer**<br>August 2023 – July 2025 · Dubai, UAE, remote<br>I delivered 45+ responsive pages and 60+ reusable React and TypeScript components for live chat, fleet tracking and ticketing. |
+| <img src="assets/royex.svg" width="112" alt="Royex Technologies"> | **[Royex Technologies](https://www.royex.ae/) · Frontend Developer**<br>August 2023 – July 2025 · Dubai, UAE, remote<br>I delivered 45+ responsive pages and 60+ reusable React and TypeScript components for live chat, fleet tracking and ticketing. |
 | <img src="assets/icons/BriefcaseBusiness.svg" width="38" alt="Engineering"> | **Lumen Soft Tech Limited · Full Stack Developer**<br>January 2022 – November 2023 · Dhaka, Bangladesh<br>I built React and Express applications, optimized MongoDB queries and deployed services on AWS, Render and Vercel. |
 
 <details>

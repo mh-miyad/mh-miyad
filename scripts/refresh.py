@@ -2,7 +2,7 @@
 import os, json, urllib.request, time, datetime as dt, calendar, collections
 from pathlib import Path
 from xml.sax.saxutils import escape
-import base64, hashlib, math
+import hashlib, math
 COLORS={'Cyan':'#48e3ff','Blue':'#8bb1ff','Mint':'#64e8bc','Amber':'#ffbd60','Violet':'#cb9aff','Rose':'#ff9fb5'}
 BG='#081223'
 INK='#ecf5ff'
@@ -177,18 +177,6 @@ def signals(people):
             b+=rect(x+j*6,y-v,4,2*v,COLORS[c],2)
         b+=text(x+95,y+72,name if len(name)<17 else name[:14]+'…',20,INK,'middle')
     return svg('Guestbook signatures',1060,h,b)
-def official_logo():
-    # Pin a local copy of the public Royex header mark on a dark surface.
-    target=OUT/'royex.svg'
-    if target.exists():return
-    try:
-        with urllib.request.urlopen(urllib.request.Request('https://www.royex.ae/images/logo.png',headers={'User-Agent':'Miyad-Profile/1.0'}),timeout=12) as response:
-            raw=response.read(100000)
-        if not raw.startswith(b'\x89PNG\r\n\x1a\n') or len(raw)>=100000:raise ValueError('Unexpected logo format')
-        data=base64.b64encode(raw).decode('ascii')
-        target.write_text('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 174 72" width="174" height="72"><rect width="174" height="72" rx="10" fill="#111"/><image x="12" y="12" width="150" height="48" xlink:href="data:image/png;base64,'+data+'"/></svg>')
-    except (OSError,ValueError):
-        print('Royex header image unavailable')
 if __name__=='__main__':
     author,counts=history()
     stars,languages=repositories(author)
@@ -207,4 +195,3 @@ if __name__=='__main__':
         readme.write_text(before+start+'\n\n'+report+'\n\n'+end+after,encoding='utf-8')
     else:
         print(report)
-    official_logo()

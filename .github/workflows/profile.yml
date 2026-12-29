@@ -31,7 +31,6 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md assets/calendar.svg assets/week.svg assets/languages-v2.svg assets/languages-v2-mobile.svg assets/signals.svg
-          if [ -f assets/royex.svg ]; then git add assets/royex.svg; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh GitHub statistics and visitor signatures'
             git push
