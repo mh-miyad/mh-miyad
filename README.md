@@ -60,11 +60,12 @@ I also use HTML, CSS, GraphQL, Prisma, Socket.IO, .NET, Supabase, Nginx, GitHub 
 
 | GitHub statistics | Result |
 |:--|--:|
-| Total contributions since Dec 2022 | **11,573** |
+| Total contributions since Dec 2022 | **11,574** |
 | Current streak | **17 days** |
+| Previous streak | **24 days** |
 | Longest streak | **101 days** |
 | Stars earned | **11** |
-| Contributions in 365 days | **5,624** |
+| Contributions in 365 days | **5,625** |
 | Active days in 365 days | **348** |
 | Best day in 365 days · 11 Jul 2026 | **69** |
 
@@ -191,7 +192,14 @@ Signed tiles count participating GitHub accounts. The demo visitor number is ran
 
 <!-- rug-activity:start -->
 
-[View my contribution history](https://github.com/mh-miyad?tab=overview)
+| Period | Commits | Contributions |
+|:--|--:|--:|
+| Today | **9** | **9** |
+| Yesterday | **0** | **45** |
+| Last 365 days | **95** | **5,625** |
+| 2025 | **235** | **2,906** |
+
+GitHub snapshot · 29 Dec 2026 at 02:01 UTC · Updated daily
 
 <!-- rug-activity:end -->
 
