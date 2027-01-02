@@ -71,10 +71,10 @@ I also use HTML, CSS, GraphQL, Prisma, Socket.IO, .NET, Supabase, Nginx, GitHub 
 
 <picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/highlights-mobile.svg">
-  <img src="assets/highlights.svg" width="100%" alt="Total contributions — 11,689 (Since Dec 2022) · Current streak — 19 (Days in a row) · Previous streak — 24 (Days in a row) · Longest streak — 101 (Days in a row) · Stars earned — 11 (Public repositories) · Contributions — 5,696 (Last 365 days) · Active days — 347 (Last 365 days) · Best day — 78 (31 Dec 2026 · Past year)">
+  <img src="assets/highlights.svg" width="100%" alt="Total contributions — 11,747 (Since Dec 2022) · Current streak — 21 (Days in a row) · Previous streak — 24 (Days in a row) · Longest streak — 101 (Days in a row) · Stars earned — 12 (Public repositories) · Contributions — 5,754 (Last 365 days) · Active days — 349 (Last 365 days) · Best day — 80 (31 Dec 2026 · Past year)">
 </picture>
 
-Updated 01 Jan 2027 UTC · [Public repositories](https://github.com/mh-miyad?tab=repositories)
+Updated 02 Jan 2027 UTC · [Public repositories](https://github.com/mh-miyad?tab=repositories)
 
 <!-- github-stats:end -->
 
@@ -199,10 +199,10 @@ Signed tiles count participating GitHub accounts. The demo visitor number is ran
 
 <picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mh-miyad/mh-miyad/main/assets/periods-mobile.svg">
-  <img src="assets/periods.svg" width="100%" alt="Today — 0 commits, 0 contributions · Yesterday — 0 commits, 78 contributions · Last 365 days — 97 commits, 5,696 contributions · 2026 — 97 commits, 5,708 contributions">
+  <img src="assets/periods.svg" width="100%" alt="Today — 1 commits, 1 contributions · Yesterday — 31 commits, 41 contributions · Last 365 days — 146 commits, 5,754 contributions · 2026 — 114 commits, 5,724 contributions">
 </picture>
 
-GitHub snapshot · 01 Jan 2027 at 00:40 UTC · Updated daily
+GitHub snapshot · 02 Jan 2027 at 00:44 UTC · Updated daily
 
 <!-- rug-activity:end -->
 
